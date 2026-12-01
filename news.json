@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-11-30T08:20:29.117Z",
+ "generatedAt": "2026-12-01T02:00:10.779Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
    {
     "publisher": "머니투데이",
-    "title": "주담대 금리 15년 만에 최고인데…한은 또 인상, '7% 주담대' 오나 - 머니투데이",
+    "title": "주담대 금리 15년 만에 최고인데…한은 또 인상, '7% 주담대' 오나",
     "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeDQtVkRCM0FyZ1FVY0l3STBpdnJqV0IxVkIxdEFmanY2dUNOSzI1bVNvSnNpUnFXaEZPQUxBU1FYU3lGUTBfWHhQNXd3RDJkNFUxODFoM1FCeVNIdHVkOVdoc2VpLW5uRFdF0gFwQVVfeXFMTjczV0xVS2FKb2xWeVNWenAydGNIczFTVHBGQk1aMktsblE1Z19wTWoydUI3N0o0aFVncEY4Z01CRG1Fb21NRmVwZF9HQ2VHSVcwY3A4NkVPQjZSajM2RlJLelhFYmg4Q1VlTDRmLTF0Yg?oc=5",
     "sourceUrl": "https://www.mt.co.kr",
     "excerpt": "",
@@ -20,12 +20,12 @@
     "date": "2026-10-22"
    },
    {
-    "publisher": "경남신문",
-    "title": "한은, 기준금리 동결… 경남 부동산시장 회복은 ‘글쎄’",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WdEt0RHM3ZHl1VzBFaElsOC1PNUtLVWlWQlV6ZFhmMkJwVExNWjd1RnViQ0tNTWxSYmVOYmlPeE84Q204QU56Y1ZrQ3JlUjRTbjZ6eWQ5VWZKTEdVNUhLZHJrYWpVQUFBMzJJ?oc=5",
-    "sourceUrl": "https://www.knnews.co.kr",
+    "publisher": "연합뉴스",
+    "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE45X2RNVE11bHlHbjQtdmg2bC1ZbzlmN0NoLXlHQTc1S3NrMzUtMnY1ZGptM1lhUDh5MHNsZG9WQnJJWVUzdjltcmpEeVhMVnYtLWJUbm9YcVlnR2kzeE5TbQ?oc=5",
+    "sourceUrl": "https://www.yna.co.kr",
     "excerpt": "",
-    "date": "2026-10-23"
+    "date": "2026-11-29"
    },
    {
     "publisher": "용인신문",
@@ -36,12 +36,12 @@
     "date": "2026-10-26"
    },
    {
-    "publisher": "중기이코노미",
-    "title": "기준금리 3.25%로 인상됐는데…부동산 시장 영향은",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5heGhLR3M3WDd4VE14NE1ZZktZT0VaZmpGVW0wdjMySC1RQmNhYnI5RFFLX01IeFFDZWFZcVZJZlBDU0hJNmhGX3FtREdVV195V0lCNmFOa2RRUm5YY19BdUl6cUo5OGdDbXc?oc=5",
-    "sourceUrl": "https://www.junggi.co.kr",
+    "publisher": "경남신문",
+    "title": "한은, 기준금리 동결… 경남 부동산시장 회복은 ‘글쎄’",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WdEt0RHM3ZHl1VzBFaElsOC1PNUtLVWlWQlV6ZFhmMkJwVExNWjd1RnViQ0tNTWxSYmVOYmlPeE84Q204QU56Y1ZrQ3JlUjRTbjZ6eWQ5VWZKTEdVNUhLZHJrYWpVQUFBMzJJ?oc=5",
+    "sourceUrl": "https://www.knnews.co.kr",
     "excerpt": "",
-    "date": "2026-11-26"
+    "date": "2026-10-23"
    }
   ],
   "supply": [
@@ -84,6 +84,16 @@
     "sourceUrl": "https://kbthink.com",
     "excerpt": "",
     "date": "2026-10-29"
+   }
+  ],
+  "subs": [
+   {
+    "publisher": "경제시그널",
+    "title": "\"당첨돼도 한 달 안에 14억 현금\"… 잠실 '줍줍' 3가구에 6만4천명, 최대 24억 차익의 조건",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1rNGw1QVFUSE54R2tfOHE1MUNSY2dyeHZ3Z3pNNjJBbzlkcGZpZ3dzczdMSmlBWkwtT1JxVDVfeHJfMDFtSjhmMHhpT0pYV00wUElWczltMG0zUDFiQmZmNzJiNkY5MVFEVVQ5Wnc1RHNtb0k?oc=5",
+    "sourceUrl": "https://www.economicsignal.co.kr",
+    "excerpt": "",
+    "date": "2026-11-25"
    }
   ],
   "tax": [
@@ -131,11 +141,19 @@
   "stat": [
    {
     "publisher": "머니투데이",
-    "title": "집값 잡혔다는데 빌라마저 뛴다…거래절벽이 만든 통계의 착시 - 머니투데이",
+    "title": "집값 잡혔다는데 빌라마저 뛴다…거래절벽이 만든 통계의 착시",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Tb2k4SmQtOWJBcFk2ZXRHQUllY213MjFyaHZ6V2JqcjVLZDNfLWxncVpLRUtZNXNQdEdGUkJWbjRMTXp0dDFFRTZQb3NPemZfbVBtdFBqRGRlV2NzdFBnU29aRWlkWXlDdXfSAW9BVV95cUxOaEkzZk51UHVDNndFSV82MDR0NWZuV2ZhcWcxOGJkXzczQ0NqMUFsczF0eGJwRTJVeUhiM2FoTE1fTEdhVmMxWW9ZcWl1VVRpeDJMUndpb1JRMWlIZlRfR2ZIY2VjMXd0bWFGanRuUDQ?oc=5",
     "sourceUrl": "https://www.mt.co.kr",
     "excerpt": "",
     "date": "2026-11-25"
+   },
+   {
+    "publisher": "시사프리즘",
+    "title": "서울 집값 90주째 상승, 강남은 하락…이 대통령 '가짜뉴스' 공방, 통계는 무엇을 말하나",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQm5ZSUlfWmVpV0tqRnR6VUs1dXpkYUNXOTVwcjlHYTJEdjBtLXpaN0FrR3ZOSnZ5OUNGMUlFc253UExYcGxsOGE4LXpqNkJkQ2c5Q3lJYVhIS0xXWS1qUWpaWFR4TVdK?oc=5",
+    "sourceUrl": "https://www.giprism.com",
+    "excerpt": "",
+    "date": "2026-11-05"
    },
    {
     "publisher": "https://www.seoulilbo.co.kr/",
@@ -146,28 +164,20 @@
     "date": "2026-11-04"
    },
    {
+    "publisher": "KB Think",
+    "title": "李 대통령 걱정한 부동산 통계, 어떤 것 있나 살펴보니",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE96dmZ6dks0Tk01QUZ4VFcxU2N3Z1JqYWZGcExwVG9OZlhpaHlaeFdHT1Z4QloxbTZEazYzQTZQOGUwSWdXS1NNRkVYREVmb05jdy1MNWNVb21fWi1tTVlYNnM0aUtYeFlzTkhjYmphZU5sZw?oc=5",
+    "sourceUrl": "https://kbthink.com",
+    "excerpt": "",
+    "date": "2026-11-04"
+   },
+   {
     "publisher": "시사저널",
     "title": "[팩트체크] 李대통령 “집값 놀라울 정도로 떨어져”…사실일까?",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0tekcxaUhZWjdseXprcktFNDlLTlNKc1N6VWttNEc1X2F5TmRKd2FMN29Ya0pBZmE3d3dMRzBOT1RzbkNic3ZDbGlJa1Q4bHczOWJaRUp0OUxJclEteGVyS2pBb2N6OEhfbU9oWUhWY9IBc0FVX3lxTE9IY0hEdlE5N3FTZXU4NWY5Tk91MUhINXVOMWZYTm1tbTI3Z2lOQmo5LVlyMEctbklOd0VzQUQ3ZEhyOGVwcnh6YmlFQmI2bzZsYXZfeExPRXNBZi1NR2NzVFgxUEhlQkNXSGVRd0NkUWtIcG8?oc=5",
     "sourceUrl": "https://www.sisajournal.com",
     "excerpt": "",
     "date": "2026-11-03"
-   },
-   {
-    "publisher": "딜라이브뉴스",
-    "title": "서울 아파트값 상승 지속…강남권은 하락",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GY25kTHJLdFA2TmFhS2lWYkRlaDZUSlJKbndMR0tEODkzcnY2cFN4NHI3ZXM4eHpmTGFkZmpCM0dBT3BDNkZpdTJ6dFNkOVIzdFY1dFBqWVk3UlV1amJOcm13WG1MUQ?oc=5",
-    "sourceUrl": "https://news.dlive.kr",
-    "excerpt": "",
-    "date": "2026-11-19"
-   },
-   {
-    "publisher": "시사프리즘",
-    "title": "서울 집값 90주째 상승, 강남은 하락…이 대통령 '가짜뉴스' 공방, 통계는 무엇을 말하나",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vQm5ZSUlfWmVpV0tqRnR6VUs1dXpkYUNXOTVwcjlHYTJEdjBtLXpaN0FrR3ZOSnZ5OUNGMUlFc253UExYcGxsOGE4LXpqNkJkQ2c5Q3lJYVhIS0xXWS1qUWpaWFR4TVdK?oc=5",
-    "sourceUrl": "https://www.giprism.com",
-    "excerpt": "",
-    "date": "2026-11-05"
    }
   ],
   "lease": [
@@ -256,6 +266,14 @@
   ],
   "loan": [
    {
+    "publisher": "한국경제",
+    "title": "주담대 월급의 OO% 이하로 받으세요 | 연수원",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sUEV2bWgyM20xZU5idWJMUk5QUERwcVV1Q24zWjI1a1VvMGNuc1pCUlhUYjdmU3pmeldRejNFZDByQVZFU3hyaGp6cHhIRU41dWJoblFDdlU2dw?oc=5",
+    "sourceUrl": "https://www.hankyung.com",
+    "excerpt": "",
+    "date": "2026-11-10"
+   },
+   {
     "publisher": "영남경제",
     "title": "2026년 9월 가계대출 작년 12월이후 처음으로 2.2조 감소",
     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12SDJ4a3A2OS1Qdmx5VnFhc1ltd29PcFBzSGxDbVNJWHo1eVh6Z3RlMWZrcWQ2NmMzWF9RV3JzM3ExeGVzREh4c1g4cmc3SXZJQU5vNWhJX0xXUm1LVl9wRUVHWW4zQ1E?oc=5",
@@ -286,14 +304,6 @@
     "sourceUrl": "https://www.fnnews.com",
     "excerpt": "",
     "date": "2026-10-30"
-   },
-   {
-    "publisher": "서울경제",
-    "title": "거래·인허가 뚝…부산시, 부동산 침체 뚫을 ‘금융·세제’ 정부에 건의",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9vRktNUTRTbFZVQ3ZZNmFGN1FhMHpVTllpQmRXWkhXcFdfTG9YVTFNNXVBdnp5Wm4xWV8tWTJHWWZjUXBaMnhINVZaOG0yNFVRdUHSAVNBVV95cUxNSWhUbTg1a2R1UUJIVzNVcHV4bVphLUF1US0zVXc0cTR3YlFialRLcTFsZFYya0M4U2J4dVB6OXR5VHd4THdXczJoVmdpNnVnMkZLOA?oc=5",
-    "sourceUrl": "https://www.sedaily.com",
-    "excerpt": "",
-    "date": "2026-11-27"
    }
   ],
   "presale": [
@@ -356,20 +366,20 @@
     "date": "2026-11-09"
    },
    {
-    "publisher": "브릿지경제",
-    "title": "춘천역 일원, 수도권 50분대 ‘복합 거점’으로 탈바꿈… 춘천시, 역세권 개발계획 용역 발주",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CeWMtdUFVSUk5ci1TenpmTzFidzhDcEpqZnlfM1V0Zk1XOWR4SGc4MTlSWHByZEp3NjZtNlg1ZTJ2V0xxXzh6dmxaU1N3UEJoSmd4RV8zaHIzdw?oc=5",
-    "sourceUrl": "https://www.viva100.com",
-    "excerpt": "",
-    "date": "2026-10-28"
-   },
-   {
     "publisher": "중부일보",
     "title": "GTX-C 기대감에 의정부 집값 상승…거래량 증가에 10억 원 거래도 발생",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByMk5CTEU4bUVKZm1CVC1pMzlKcXJRUnBKSG5HbXkwWEhjNlRJV29kWWtpalozZlRLc29QMGdkQjY2UlRZVndGYWJzMkJNVjljWTVwUE5iVnRhTW1MZDhkbjFaTjJGWmhsVTI3Tl9ZZw?oc=5",
     "sourceUrl": "https://www.joongboo.com",
     "excerpt": "",
     "date": "2026-10-22"
+   },
+   {
+    "publisher": "창원특례신문",
+    "title": "트리플 역세권 아파트, GTX-C에 주목받는 3곳은?",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SHVVRXVOY0RYS3hrMi1IWEJUSEFfRUx4X3FkUnphNjM4VUxPZ3JNV3BiYW8tbE5OZlNnemo4ZllDZllsVmlnMk91Y2lXMWhla3dTRXN2djRpQUdMNUcwZDRFNTY3eDDSAWtBVV95cUxNcW9FVUtxbEkwQ1hpQnZRMF84VlhXMVppaEdiZi1FV24wZEplOHh6dWlmNzFXWVdwNHFzbGZoMkVOV3cxM2N2TzNVeTVmdG5rcFJxSUhwMTctMGVKdVBVMGlZTS1RT1J5UXNJMA?oc=5",
+    "sourceUrl": "https://www.cwtr.co.kr",
+    "excerpt": "",
+    "date": "2026-10-18"
    },
    {
     "publisher": "국토일보",
@@ -384,26 +394,18 @@
    {
     "publisher": "매일경제",
     "title": "“집값보다 높은 전세금에 주택 55채 매입”…전세사기 의심 88건 덜미",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA1aTJWQ05LOHlZR1JObEgzRnZVVjNyalB4TGRaMWlJRWFoZk1rRnUtcVc4eGNxdjM2OTYwOVJKVnBMNWhKZDFHVVR1RnlnR0hrU0pJRXNoR1dSTGZuVVpzUmFULWhoYTBiQ0N1ZmJneV83UQ?oc=5",
-    "sourceUrl": "https://re.mk.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zaHNTbnh3bUVJQ3YyWXFYZm1ieW1zZDVDR3NzQUdFSjVnWlBYNC1GRHktZy1vLU1mME9NTGp2MlJfd2VkODdfUmt6cy1lVF9HTG9odg?oc=5",
+    "sourceUrl": "https://www.mk.co.kr",
     "excerpt": "",
     "date": "2026-11-27"
    },
    {
     "publisher": "네이버 프리미엄콘텐츠",
-    "title": "경기 파주시(坡州市) · '26년 11월 부동산 흐름 (GTX-A 강남 직결은 또 해를 넘겼다 — 30주 중 27주 내린 파주, 역 앞 새 분양엔 51대 1)",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1DNDVaLVY2TGlmMU1yNUNzMHZIb1M2eXF2akhLSHpjbV9GNGpQUEpway1ndUlBTTNuV21ZbldmcUlkcEU5Wlc0ZEplZDJCYnYtdmlSZmFMckJoSjdCRURfRS1OX1RCWXgzRHR5dHBSMlpzSUNuUmNvQS1HNUk?oc=5",
+    "title": "경기 남양주시(南楊州市) · '26년 11월 부동산 흐름 (덕소 넉 달 새 1.8억 — 4구역 관리처분·라온 분양권이 끌어올린 한강변 뉴타운)",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ub3BUYkRuTDRQSHd3R1ZDY2NHRXB1MHd0TDU4VkZsM3dRSTd3V2Y5VkdVS0pPdUhDZjE3YV9zV3M4ME5nLV9qWDY5Vm90b0ljMl9PV3V0NE9xUGlnZ0djd29HTmxxeHA2X2ptUUY3U3JlY25CRWRCU00ycFM?oc=5",
     "sourceUrl": "https://contents.premium.naver.com",
     "excerpt": "",
-    "date": "2026-11-05"
-   },
-   {
-    "publisher": "매일경제",
-    "title": "“집값보다 높은 전세금에 주택 55채 매입”…전세사기 의심 88건 덜미",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zaHNTbnh3bUVJQ3YyWXFYZm1ieW1zZDVDR3NzQUdFSjVnWlBYNC1GRHktZy1vLU1mME9NTGp2MlJfd2VkODdfUmt6cy1lVF9HTG9odg?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-11-27"
+    "date": "2026-11-02"
    },
    {
     "publisher": "브런치",
@@ -415,22 +417,14 @@
    },
    {
     "publisher": "네이버 프리미엄콘텐츠",
-    "title": "경기 남양주시(南楊州市) · '26년 11월 부동산 흐름 (덕소 넉 달 새 1.8억 — 4구역 관리처분·라온 분양권이 끌어올린 한강변 뉴타운)",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ub3BUYkRuTDRQSHd3R1ZDY2NHRXB1MHd0TDU4VkZsM3dRSTd3V2Y5VkdVS0pPdUhDZjE3YV9zV3M4ME5nLV9qWDY5Vm90b0ljMl9PV3V0NE9xUGlnZ0djd29HTmxxeHA2X2ptUUY3U3JlY25CRWRCU00ycFM?oc=5",
+    "title": "서울 강동구(江東區) · '26년 11월 부동산 흐름 (59㎡ 3.4억~3.9억, 토지는 빌려 쓴다 — 고덕강일3단지 1,305가구, 강일동 시세의 3분의 1에 나왔다)",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9qRERhSDlfbDU2ai1ZV1F4QVg5UzhsaDdiaWVBSlVpYVlFTXJEQXd2Qmdid1NUN2hNWGowZ3EtZjhQeEw5SmdaZnRUSzYxSk1VdnVyb2NjZ0dNY1RfaVFVMzFhWkJjaTNrak9zNXV6X2ZFVUlVMGcwSkpjR2o?oc=5",
     "sourceUrl": "https://contents.premium.naver.com",
     "excerpt": "",
-    "date": "2026-11-02"
+    "date": "2026-11-05"
    }
   ],
   "newtown": [
-   {
-    "publisher": "뉴스핌",
-    "title": "분양가 40% 오르자 청약 열기 시들…3기 신도시 밖 공공분양 '한파'",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zeGdxbnRwQzJxU19hOGtBUG5iWi1OY2RLclRMam5rX09CUnBBbVBmR1puTTk4VVFVNFB0cWNZS1pJSjJDeVhRbkZ0aFc1NnN6Q3hIRmdkQWI0Z0Ns?oc=5",
-    "sourceUrl": "https://www.newspim.com",
-    "excerpt": "",
-    "date": "2026-11-25"
-   },
    {
     "publisher": "조선일보",
     "title": "‘공급 전격전’ 가로막는 3중벽… 3기 신도시도 첫 입주까지 8년 걸려",
@@ -462,6 +456,14 @@
     "sourceUrl": "https://www.fnnews.com",
     "excerpt": "",
     "date": "2026-11-14"
+   },
+   {
+    "publisher": "네이버 프리미엄콘텐츠",
+    "title": "경기 고양시 덕양구(德陽區) · '26년 11월 부동산 흐름 (대곡역 남측까지 1만 3,400가구 — 덕양은 올해 2.26%, 경기 평균의 3분의 1 수준)",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5WRjc5WnNxRHJLdHE5eUJhYk5YXzFZTDJoZTdaQjBrNlFENUZkZnlobmd3UHNoaTVxakVSUFFsNGVfaVlXbFN1dHFtQlhnZUxGMjVFRjB3Ti1qdXZYMnZlN1hIQ0o3eGtjZ3JscWVSbTNES0llNjR5cHB1MlA?oc=5",
+    "sourceUrl": "https://contents.premium.naver.com",
+    "excerpt": "",
+    "date": "2026-11-06"
    }
   ]
  }
