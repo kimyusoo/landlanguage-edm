@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T20:28:22.793Z",
+ "generatedAt": "2026-12-06T07:30:09.248Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -140,6 +140,14 @@
   ],
   "stat": [
    {
+    "publisher": "머니투데이",
+    "title": "집값 잡혔다는데 빌라마저 뛴다…거래절벽이 만든 통계의 착시",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Tb2k4SmQtOWJBcFk2ZXRHQUllY213MjFyaHZ6V2JqcjVLZDNfLWxncVpLRUtZNXNQdEdGUkJWbjRMTXp0dDFFRTZQb3NPemZfbVBtdFBqRGRlV2NzdFBnU29aRWlkWXlDdXfSAW9BVV95cUxOaEkzZk51UHVDNndFSV82MDR0NWZuV2ZhcWcxOGJkXzczQ0NqMUFsczF0eGJwRTJVeUhiM2FoTE1fTEdhVmMxWW9ZcWl1VVRpeDJMUndpb1JRMWlIZlRfR2ZIY2VjMXd0bWFGanRuUDQ?oc=5",
+    "sourceUrl": "https://www.mt.co.kr",
+    "excerpt": "",
+    "date": "2026-11-26"
+   },
+   {
     "publisher": "딜라이브뉴스",
     "title": "서울 아파트값 상승 지속…강남권은 하락",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GY25kTHJLdFA2TmFhS2lWYkRlaDZUSlJKbndMR0tEODkzcnY2cFN4NHI3ZXM4eHpmTGFkZmpCM0dBT3BDNkZpdTJ6dFNkOVIzdFY1dFBqWVk3UlV1amJOcm13WG1MUQ?oc=5",
@@ -170,14 +178,6 @@
     "sourceUrl": "https://www.newspim.com",
     "excerpt": "",
     "date": "2026-10-22"
-   },
-   {
-    "publisher": "https://www.seoulilbo.co.kr/",
-    "title": "이 대통령 “서울 집값 놀라울 정도로 하락” vs 오세훈 “집계 이래 최고”",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PZTBBNl9ha0JwZ2pWSGJwNGVydWxhbnpnbXoyYXR2dnAzQ1ZLTk82eEpmU1VQbEpXQXh2VC1XM3dpcDJmb0FKNG9TaUhTQlUwWk9EX25xT2NrbEpqZEdEbnVaNlJhQVlzNWJkN1Nn?oc=5",
-    "sourceUrl": "https://www.seoulilbo.co.kr",
-    "excerpt": "",
-    "date": "2026-11-04"
    }
   ],
   "lease": [
@@ -198,20 +198,20 @@
     "date": "2026-11-05"
    },
    {
-    "publisher": "이모작뉴스",
-    "title": "집주인은 월세 받고, 세입자는 전세로 산다…‘전월세 안심신탁’ 첫발",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0eEhiUExRNkNwdFI5c3FWaHY0VUNWOTFPRjdsVDQ1d3B4Q2RabVlWRUNBTk9wTkxjY1ZPRXpSVDNMQmVwcHJ4TEt5OU1hSFRETGdyZzZxODN0d210a3lmOGdaTkZLZ0R60gFsQVVfeXFMTmVQS0l6a2dUTG1aOGdEY05wTTJmUkdna0VLRlBDUFNKODFGVUJZZTlrenVWNGFYYlpfbHVnamhtUEd0aENiM1dDTUFhRGpCVEtsbDVCekJpa0lSYldFZlRDRldsTmlqbHFHczND?oc=5",
-    "sourceUrl": "http://www.emozak.co.kr",
-    "excerpt": "",
-    "date": "2026-11-06"
-   },
-   {
     "publisher": "KB Think",
     "title": "월세를 전세로 바꾼다…HUG '전월세 안심신탁' 첫 임대인 모집",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Jc0psVVR1ZldQdjNhY3R5YWM3cUpEdFQ2VzJmZXJPdmdFbkItczJReVFZV2hEQXZTeGlNdVZsdGJ4OG82TG1waGhtYS0zdFM0UkptQ01EVGZURlNwNGpDbDQ4VlVnVWVfcXdtZnZjSjBZUQ?oc=5",
     "sourceUrl": "https://kbthink.com",
     "excerpt": "",
     "date": "2026-11-04"
+   },
+   {
+    "publisher": "이모작뉴스",
+    "title": "집주인은 월세 받고, 세입자는 전세로 산다…‘전월세 안심신탁’ 첫발",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0eEhiUExRNkNwdFI5c3FWaHY0VUNWOTFPRjdsVDQ1d3B4Q2RabVlWRUNBTk9wTkxjY1ZPRXpSVDNMQmVwcHJ4TEt5OU1hSFRETGdyZzZxODN0d210a3lmOGdaTkZLZ0R60gFsQVVfeXFMTmVQS0l6a2dUTG1aOGdEY05wTTJmUkdna0VLRlBDUFNKODFGVUJZZTlrenVWNGFYYlpfbHVnamhtUEd0aENiM1dDTUFhRGpCVEtsbDVCekJpa0lSYldFZlRDRldsTmlqbHFHczND?oc=5",
+    "sourceUrl": "http://www.emozak.co.kr",
+    "excerpt": "",
+    "date": "2026-11-06"
    },
    {
     "publisher": "땅집고",
@@ -340,12 +340,12 @@
     "date": "2026-11-01"
    },
    {
-    "publisher": "이투데이",
-    "title": "11월 분양가 상한제 아파트 5205가구 공급⋯청약 경쟁률 3배 높아",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1xLVVwRVFGZ0gwSmJ6RUxxXzJ0LVZMUy1pRDAxNTVFeUJrMGxtejlFUnFINDFHTWl4TklGZ2k2X2hSdmlwMExjTUJxS1AzWVE5TzJNRQ?oc=5",
-    "sourceUrl": "https://www.etoday.co.kr",
+    "publisher": "땅집고",
+    "title": "84점 만점 통장 등장한 '그 아파트', 악성 미분양 단지 됐다고?",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsdjdqaHh4WkxtVWkwaTVySHRXeEpiOWphaFZmVW5odlZZdjhURDYwU1U2bmhuZ2I1UXFPTnluS2FLN1VtdHNOX21JQW0wUUhETjdMWmJiRmpldHBlXzlJY2NKZERaa2FfS0lYa0lmVzRRVFNoakhOUzVHalNwUHPSAXNBVV95cUxOdkxEdzgtOXVEankyVWhlay1namV2VnVPMDRvNW1LOXREZllSM0NYTnFIcWJEekNkRFM2aElaMVFwQWVSUm9sOE9BeXZTeThXQXFiTzd0REpEREdmY3p1TDd1eS14eEVqWWxlNHVkNTdHbGxN?oc=5",
+    "sourceUrl": "https://realty.chosun.com",
     "excerpt": "",
-    "date": "2026-11-06"
+    "date": "2026-10-31"
    }
   ],
   "gtx": [
