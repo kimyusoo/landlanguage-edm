@@ -1,16 +1,8 @@
 {
- "generatedAt": "2026-12-07T08:07:31.383Z",
+ "generatedAt": "2026-12-08T01:58:44.136Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
-   {
-    "publisher": "네이버페이 머니스토리",
-    "title": "기준금리 3.25%로 올린 한은, 이번엔 왜 인상을 택했을까?",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5ZWUV5SkJHSUhQUk5qVUUtQ1NlbVAyTXA1ZFJUdW5HbjQyNkRveTBvNVNYMWl2X3h5eVFzYlVxd2xoT2dxS0E5b3h3MFhhWHpTTXc?oc=5",
-    "sourceUrl": "https://story.pay.naver.com",
-    "excerpt": "",
-    "date": "2026-11-26"
-   },
    {
     "publisher": "머니투데이",
     "title": "주담대 금리 15년 만에 최고인데…한은 또 인상, '7% 주담대' 오나",
@@ -34,6 +26,14 @@
     "sourceUrl": "https://www.yonginilbo.com",
     "excerpt": "",
     "date": "2026-10-26"
+   },
+   {
+    "publisher": "비즈워치",
+    "title": "한발 더 남았다…11월 금리인상 가를 GDP·연준에 쏠린 눈",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9TdlZ5UkE2WV9TYmRoZmVrcnUyaXlCOGNLZlpOZnFOOGRjaWdoY1FOTzZwNURXaWM0UmU1TTFUOGFVM0RrWGxYVjJjZElJMHdaSzNtSE15SWl2TkdNZWplWm44YU5tWDl6WXFN?oc=5",
+    "sourceUrl": "https://news.bizwatch.co.kr",
+    "excerpt": "",
+    "date": "2026-10-25"
    },
    {
     "publisher": "KB Think",
@@ -62,14 +62,6 @@
     "date": "2026-10-29"
    },
    {
-    "publisher": "조선일보",
-    "title": "경기도 6곳 그린벨트 풀어... 신규 택지 7만6700가구 공급",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTlZ0N1VmRFNzV094SkNLdmY5dXlGT0hJaDJQNzR0emtNT2I3VFBObTd0dW52SExYY2hnUHpvOHVqODJ4dHlTdUJzTWd4TFFiZHJ2WGplUU5KSnVYOVRfNk1QRVl2d2pWT1ZrZ05ORFdDWWF1S0p5UDBrY2FLbE05b2NTVFE2a3Z4?oc=5",
-    "sourceUrl": "https://www.chosun.com",
-    "excerpt": "",
-    "date": "2026-10-29"
-   },
-   {
     "publisher": "서울파이낸스",
     "title": "홍지선 국토장관 \"서울 주택 공급 확대\"···정비사업·용산 개발 추진",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5lWmFoQ0swcTBRMlR6NDRRazA1VVV0WEh6WmhxR0w5Q080WnhkVFFQVTUxcXZBYzY4MGQyUU5BanBieWZHQkc4bjI2enlxb0toN3JRdGRkYWJ5VkpqWlJ3cENvalRvOTRLa2c?oc=5",
@@ -78,23 +70,23 @@
     "date": "2026-11-05"
    },
    {
-    "publisher": "대전일보",
-    "title": "지방 부동산 대책은 빠졌다…또 수도권 주택공급만",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vZHNmeUl0TkdtRXFQQVEtRGdEMUNJdTF0cXhvbi1CaVNHNDFRVlNtUnZsVEpuYmc1VWNnOHd2Q0tnb1ZONXMwWW1mR1pQRS1mMFFMLVhrU3NZTjQ0NEtHUHBuaVh4Yi12V0pkNDFyTdIBc0FVX3lxTE5iclIwS2tyQlgwS2RQUWZTTDlTME1kM1dWSEEyWk9OaWtsMGhYZnBPQ3hSaXVCMzl3RGh3TnhKMHJweUpBT1FnVkV0NVFjZFVxaHgybzhMYUlkRTdCd1kyUWdGTkFqYWRmdm1DMXFwbl9LY2s?oc=5",
-    "sourceUrl": "https://www.daejonilbo.com",
+    "publisher": "조선일보",
+    "title": "경기도 6곳 그린벨트 풀어... 신규 택지 7만6700가구 공급",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTlZ0N1VmRFNzV094SkNLdmY5dXlGT0hJaDJQNzR0emtNT2I3VFBObTd0dW52SExYY2hnUHpvOHVqODJ4dHlTdUJzTWd4TFFiZHJ2WGplUU5KSnVYOVRfNk1QRVl2d2pWT1ZrZ05ORFdDWWF1S0p5UDBrY2FLbE05b2NTVFE2a3Z4?oc=5",
+    "sourceUrl": "https://www.chosun.com",
+    "excerpt": "",
+    "date": "2026-10-29"
+   },
+   {
+    "publisher": "KB Think",
+    "title": "국토장관 \"역대 정부 최대 수준의 공급…청년·신혼부부 선호 입지\"",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fVXcxTk9NYUZzdDdkeGE0VzlzandtRVRRRENURF9ibEtqUFA1OEdNQ3JHZ2ZfZERXRW44RVNReUhsUWpKNHRVOG40SENhZnZGUFFrRTAtM0hrX000aVFoNjg2UVBHaklvTklTUmpWVmZqZw?oc=5",
+    "sourceUrl": "https://kbthink.com",
     "excerpt": "",
     "date": "2026-10-29"
    }
   ],
   "subs": [
-   {
-    "publisher": "매일경제",
-    "title": "“살 사람 없다더니 분상제엔 바글바글”…시장 관망세에도 줍줍 몰리는 이유",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4TWFKeE5JYVVYeEcwYllRLXc2NlNDVi1BY0szVmJRTTBVRmFmUmFIY1VmQUFUeGlEWnFWLUNrU2JOWGtyek5Ld3dZZUVtajBzQWd6ajNFckE?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-11-11"
-   },
    {
     "publisher": "매일경제",
     "title": "‘24억 로또’ 잠실래미안아이파크 줍줍 첫날, 신혼부부 특공 1가구에만 1만명 몰렸다",
@@ -112,14 +104,6 @@
     "sourceUrl": "https://www.mk.co.kr",
     "excerpt": "",
     "date": "2026-11-03"
-   },
-   {
-    "publisher": "조선일보",
-    "title": "[뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
-    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5Ta1B2WWJPNXRXLUxOLTVSMERKMzdnemh3REZHbGVrNGM5bEZUblNVYTQ4X0xqU2dsbzlPUV90eE5mLUpwSHJTcGc3TVVfbDZKOXlVS3hiemdDV25WZHFFVi02SXdnT2ZDVVJRUXR1QWozRThsVk9wckEtVDU5dVFkc0pDRXNPaDZDQmxB?oc=5",
-    "sourceUrl": "https://www.chosun.com",
-    "excerpt": "",
-    "date": "2026-12-02"
    },
    {
     "publisher": "이로운넷",
@@ -144,9 +128,25 @@
     "sourceUrl": "https://www.themedical.kr",
     "excerpt": "",
     "date": "2026-11-07"
+   },
+   {
+    "publisher": "동아일보",
+    "title": "국회 재경위 “종부세율 올리면 세입자에 稅부담 전가 가능성”",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1reVVjZ1JMajZHZkp1cE9vNEoxOG1DR3ZGQXE1ekJCUksyeU1PaF8wejZjVHB0VzZ2MDZXMVZmOGRTdlVRS1pZaHdIaGVXOXJjTE82LVFJeUxuS1prclhWSmVianh5bWRwRzlYWTFseE5Yb2ptZHfSAWZBVV95cUxOYU11T0V0NkJtU1BXM0twUVgxb2F6cGx1cGdnZlBRRUVkZy04aVYtLXZ5WU9QMVZwdnVDQTRPY1lMN1UtYzVremRSbmdEWUplc1RfU1E3RUREZ0NfMDgwdlhjajhTVmc?oc=5",
+    "sourceUrl": "https://www.donga.com",
+    "excerpt": "",
+    "date": "2026-10-26"
    }
   ],
   "stat": [
+   {
+    "publisher": "머니투데이",
+    "title": "반토막 난 서울 아파트 거래량… 집값 상승세 줄어든다지만",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0OW1ybnJMbVRGT2Z2U21LT3VfMHVXMnVPZzdIQjZaa0xiQzFURmg0aWhiN1R1WnVONFJ4OEJrSnV1YUlUenc2Tzg4R2NmblBtaHZYcVJpWHRvTlM2bmJ1YXZCd09aMVhMTUHSAW9BVV95cUxOV1FkSl9wX2h5d0RUU01tN21SaldQalBMMnZ0SWJkM0JCRnhpQ19MVnZTWHlENGtsX2tzTVI4OGdUaGNPSmhUX3pjS2ZiRzNlUUhIX01IRXJRNXFxWnpZMUFSbEVIdDkwUDVVMDAxLVk?oc=5",
+    "sourceUrl": "https://www.mt.co.kr",
+    "excerpt": "",
+    "date": "2026-11-25"
+   },
    {
     "publisher": "딜라이브뉴스",
     "title": "서울 아파트값 상승 지속…강남권은 하락",
@@ -154,14 +154,6 @@
     "sourceUrl": "https://news.dlive.kr",
     "excerpt": "",
     "date": "2026-11-19"
-   },
-   {
-    "publisher": "머니투데이",
-    "title": "'거래량 1/4 토막' 강남만 보고 집값 꺾인다?…소수 거래가 만든 착시",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NZXprU09nSWQyc1NTRFBSYkRWZXdXQ09rbkduMmlFWWFPQnJTWllaQ1VhWEpUd2FLMENkaTJlbUVOc1dkQnNJajBLRHdxbkZOdlA1Y3E4SGlmQktUa0djYnI0MzhTMFByaHfSAW9BVV95cUxPRzg1QnBoLUFTSVIxa1ZKOWxsUlpPdUlaREZCcTZJRDA1T0N2V2hrMHItZWVadzREMm44ODFRRkFqaWFOZ1J3Wlk3Y0JuYjI5LW5HMlo2Q2VqS244R2MtUVVRWlJEbHRjOUMxRkxLbDg?oc=5",
-    "sourceUrl": "https://www.mt.co.kr",
-    "excerpt": "",
-    "date": "2026-11-25"
    },
    {
     "publisher": "시사프리즘",
@@ -214,20 +206,20 @@
     "date": "2026-11-20"
    },
    {
-    "publisher": "KB Think",
-    "title": "월세를 전세로 바꾼다…HUG '전월세 안심신탁' 첫 임대인 모집",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Jc0psVVR1ZldQdjNhY3R5YWM3cUpEdFQ2VzJmZXJPdmdFbkItczJReVFZV2hEQXZTeGlNdVZsdGJ4OG82TG1waGhtYS0zdFM0UkptQ01EVGZURlNwNGpDbDQ4VlVnVWVfcXdtZnZjSjBZUQ?oc=5",
-    "sourceUrl": "https://kbthink.com",
-    "excerpt": "",
-    "date": "2026-11-04"
-   },
-   {
     "publisher": "이모작뉴스",
     "title": "집주인은 월세 받고, 세입자는 전세로 산다…‘전월세 안심신탁’ 첫발",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0eEhiUExRNkNwdFI5c3FWaHY0VUNWOTFPRjdsVDQ1d3B4Q2RabVlWRUNBTk9wTkxjY1ZPRXpSVDNMQmVwcHJ4TEt5OU1hSFRETGdyZzZxODN0d210a3lmOGdaTkZLZ0R60gFsQVVfeXFMTmVQS0l6a2dUTG1aOGdEY05wTTJmUkdna0VLRlBDUFNKODFGVUJZZTlrenVWNGFYYlpfbHVnamhtUEd0aENiM1dDTUFhRGpCVEtsbDVCekJpa0lSYldFZlRDRldsTmlqbHFHczND?oc=5",
     "sourceUrl": "http://www.emozak.co.kr",
     "excerpt": "",
     "date": "2026-11-06"
+   },
+   {
+    "publisher": "땅집고",
+    "title": "전세금 HUG에 맡기면 월세 0원…정부, '전월세 안심신탁' 첫 모집",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1YmtDUWt2TXQybmFfR196MzQ4QUZVV1JvN1MyWURvekZYVnVUV3BCM2lZV2lGQzZLU0lxYVdrQnE3TWNxeG9qRFI1UXh5UkxXZ0J2LXYzQ2ZvU0FsQzF2R1BBUnRPWVlvM2dDUUFtX2lrMzZrZk92QndRT1BSSk3SAXNBVV95cUxQZlZuYkIxM200S0p4U0FQYTlYYzByYzctNkJla1RGdmpZRTh0MGlVRUF2TVk0b3pfRldTZjRDUG5oT1hSUWNFM3BSUm51eHpacUxkVlZzekJHT1VNTDNoSGpJeURiTzRTY0R6MG9qZ2lsOVJr?oc=5",
+    "sourceUrl": "https://realty.chosun.com",
+    "excerpt": "",
+    "date": "2026-11-04"
    }
   ],
   "redev": [
@@ -282,12 +274,12 @@
     "date": "2026-11-10"
    },
    {
-    "publisher": "스페셜타임스",
-    "title": "보금자리론 신청…자격 요건부터 한도와 금리 구조까지 한눈에 보기",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SUllXOGRlMXd5OTdFbEpUZnplTEMyZ1FXYXNsWi0tYURCWkxVVVNSQnY4bENVTWpuZFZ5WEF2VXlidzBteDhPZ1JmTVlDSmYwYy11MXVrOWRwQ3RoWng1MVBpMTlEMWpGUGNMbG56QmNfRHM?oc=5",
-    "sourceUrl": "https://www.specialtimes.co.kr",
+    "publisher": "Chosunbiz",
+    "title": "신용 1등급자도 정책 대출 못 갚아… 연체자 수 3년새 2.5배로 급증",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1lqZ0JCRmhhcnRISFU1d3U5M2FKZ3liZ0d4UlZSOEh2ZTJoRHpsZGNNSkxUV01zNVMzYURYOEJQNlRWdXZFZmJ2alZSWmpFelRqZG1KcGo3UUJfUWVHU21HblZtQjVnbV9SNWtnX0FhbFBVQ2d3U2p6bHliWnZpV3dKYVlodDkt0gGcAUFVX3lxTE5VR0tFbno1TDJTM2J1Z1ppQlhsYXE0aDFiZFhHZTdLMUVtMWQ1b3ktQmhWSWNxeUk3VXduZ3psdE1LczZYTDg3X3Y5TThPUHg2bk1adVN1NlpCSjQwUUZ2UHhxZlNDeHlpOE5hSlV0eF9JaFR2VmRrMEZ3MzRFajZXZ3N1UnRYdWFZd2dOYmxMNGkxNUkwT2dKdnBjYQ?oc=5",
+    "sourceUrl": "https://biz.chosun.com",
     "excerpt": "",
-    "date": "2026-11-19"
+    "date": "2026-12-07"
    },
    {
     "publisher": "리얼캐스트",
@@ -387,7 +379,7 @@
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43bGZGSG9DSURhU0syRXZyV0pwX2ZEc09kMUQ2MHBZQ2E3NnBfS1dpbjUzR0lMcFkxdEVfQ1VnTzRhSVQ5VXZSSGhLeUJXbkdSZW1STnRCMy1ONWdXTXhHa1NBMkphaGQ5VHfSAW9BVV95cUxORFBZam4zYTVtT1RLMmE5enBONnF1VDdUR05OYjRiVkc3eVJZS0ExYnVEQklGcmpVcWFFZjNGR1ZHZkNlU3dPOEI1OV8zdEJlZnhrb0NqaTlwWm4zUU9NTnU2QzZWbU1haDF1SDNSYWc?oc=5",
     "sourceUrl": "https://www.mt.co.kr",
     "excerpt": "",
-    "date": "2026-12-06"
+    "date": "2026-12-08"
    },
    {
     "publisher": "이데일리",
@@ -399,6 +391,14 @@
    }
   ],
   "gap": [
+   {
+    "publisher": "동아일보",
+    "title": "[사설]오피스텔 전세가율 85%… 전세 사기 경고등 다시 켤 때",
+    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmV2NENvLUJjYW80ek1qdkpzY3JaZnYxU2NfSVFvZUhpaERQYWliSWJxY19sYTROMnY2X0JITDFCVE9mcktDMEN2elB3dHlFdUR5VExNc3NJZGxQNUp3ZzFVU1Z4UTlucEdHVzR1ZHFCQW1hT1pWWlROSlQ2Sk5oTkZqRFR2NHlRcHQtbWR6S2JKNGUxbTUyZnkzMFc5dk8teE40c1p1SG_SAWZBVV95cUxNZDlxZ2h2UU5jZnEzYkdNaC11UGkxWEhPMEF3N1V5SUJRUEdXTUZrMkRickdBMVpDRm1VZDJ3eWJtaWZZZzBIYzI2bnBWNmtYSEJHd1lMT25VLVZjeXdaeXF5TWtXSUE?oc=5",
+    "sourceUrl": "https://www.donga.com",
+    "excerpt": "",
+    "date": "2026-11-01"
+   },
    {
     "publisher": "매일경제",
     "title": "“집값보다 높은 전세금에 주택 55채 매입”…전세사기 의심 88건 덜미",
