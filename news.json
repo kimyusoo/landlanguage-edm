@@ -1,16 +1,8 @@
 {
- "generatedAt": "2026-12-09T11:19:56.205Z",
+ "generatedAt": "2026-12-10T02:59:33.779Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
-   {
-    "publisher": "매일경제",
-    "title": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTVpfRkVhTnRUWjNvX24xaXhSVEZkenEtSHNTRHk3VkdMMlU3N25yQUlreC01d2V4N3hGUWFMRTlzOE51Ri1GR09OalAtYXRJNFFoUw?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-12-01"
-   },
    {
     "publisher": "머니투데이",
     "title": "주담대 금리 15년 만에 최고인데…한은 또 인상, '7% 주담대' 오나",
@@ -20,12 +12,20 @@
     "date": "2026-11-26"
    },
    {
+    "publisher": "매일경제",
+    "title": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTVpfRkVhTnRUWjNvX24xaXhSVEZkenEtSHNTRHk3VkdMMlU3N25yQUlreC01d2V4N3hGUWFMRTlzOE51Ri1GR09OalAtYXRJNFFoUw?oc=5",
+    "sourceUrl": "https://www.mk.co.kr",
+    "excerpt": "",
+    "date": "2026-12-01"
+   },
+   {
     "publisher": "연합뉴스",
     "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ2YyS1dEUGpuckFmSTBVWWFMN2lseHNmMndKdWtsUXN0VEFRVkpIdXZZS3FlM1A1UUY4NEM4OFB0MVJMWlRpRjBYR1labEJINGoyeTAwdmtBeXc?oc=5",
     "sourceUrl": "https://www.yna.co.kr",
     "excerpt": "",
-    "date": "2026-11-29"
+    "date": "2026-11-30"
    },
    {
     "publisher": "https://www.thedailyeconomy.kr/",
@@ -70,23 +70,31 @@
     "date": "2026-10-29"
    },
    {
-    "publisher": "마켓인",
-    "title": "홍지선 국토장관 “서울 주택공급, 서울시도 적극 나서야”",
-    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkalVhS29IZ1hJcVFkMTJVdy1hc1VBNFBqb2pCNGpfcXRXQ3JtVm9tc1lMUlFILUF0eVBOSzRRMDI3X1BKUEQ4blBLbGJ1b0huYU5meDQtbE52Z0JpdTdfaWpPZWtNYWVKNDhpbElMYzJVZ28?oc=5",
-    "sourceUrl": "https://marketin.edaily.co.kr",
-    "excerpt": "",
-    "date": "2026-11-05"
-   },
-   {
     "publisher": "KB Think",
     "title": "국토장관 \"역대 정부 최대 수준의 공급…청년·신혼부부 선호 입지\"",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9fVXcxTk9NYUZzdDdkeGE0VzlzandtRVRRRENURF9ibEtqUFA1OEdNQ3JHZ2ZfZERXRW44RVNReUhsUWpKNHRVOG40SENhZnZGUFFrRTAtM0hrX000aVFoNjg2UVBHaklvTklTUmpWVmZqZw?oc=5",
     "sourceUrl": "https://kbthink.com",
     "excerpt": "",
     "date": "2026-10-29"
+   },
+   {
+    "publisher": "대한경제",
+    "title": "[10ㆍ29 주택공급 대책] “중장기 공급 기반 마련…서울 집값 잡기엔 역부족”",
+    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95bWJsLU1jVXVBRHo2TjRsV25XTWVlVWRYeWsyQ1RwME5SR0NzU2tUN1JQLTZIcTdNRmdDS2VuTXVNak9MazFkVTZrZ3htRUpBa2dyX2NlTU9uNkhtRVFZdkt0bXZfQU52Q1lxWmJYYkswaWc?oc=5",
+    "sourceUrl": "https://m.dnews.co.kr",
+    "excerpt": "",
+    "date": "2026-10-29"
    }
   ],
   "tax": [
+   {
+    "publisher": "KB Think",
+    "title": "내년부터 달라지는 종합부동산세 및 양도소득세 살펴보기",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3YVoyLVRQUVVWQVdQU2ZNRjdaaHJLeE5nVUZQUS05OU9xbW05RExURUVOakJ6S1BuWjYtSEx6em1LMnNjb2ppN2ZpVjN3UmtNVmpUZ3MwS2M?oc=5",
+    "sourceUrl": "https://kbthink.com",
+    "excerpt": "",
+    "date": "2026-11-10"
+   },
    {
     "publisher": "매일경제",
     "title": "실거주 아니면 껑충 뛰는 ‘세부담’…꼬이는 부동산 세제개편안 셈법은",
@@ -118,14 +126,6 @@
     "sourceUrl": "https://www.donga.com",
     "excerpt": "",
     "date": "2026-10-26"
-   },
-   {
-    "publisher": "더메디컬",
-    "title": "[칼럼] 부동산은 살아 있다",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRW5iRnNOVXhzN1ZqV3NfZUhPbUFhaWk1ckxCN09mT3B5Z01Yc0hWdXVYWnZ0SFExczVRcnYzMGEzYTRoRHVkWHNoNEVIbGhJbUdqaWE4TXU1UXFHczhVdFZmVjBoVm9oaFHSAW5BVV95cUxNXzhIR0JDLXkzOXo1Tldob2FobG5HTFYybG9fNk5kd2JnLWIxQndtQlkxOU5EV0RIWkE3bG1hdVExSlVfNWdLSjlFVHluYURETjNwaDhtMUxXc1dJb0NPVWpMZlVpNUwxVnFSd01Sdw?oc=5",
-    "sourceUrl": "https://www.themedical.kr",
-    "excerpt": "",
-    "date": "2026-11-07"
    }
   ],
   "stat": [
@@ -222,14 +222,6 @@
     "date": "2026-11-20"
    },
    {
-    "publisher": "한국주택경제신문",
-    "title": "“재건축은 시간이 곧 비용… 외형 확대보다 실익 우선할 것”",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTzkzdzdvUWlMTDBFSGhZMFFZT2t2X194UXBRMkhvQmhkUVk1S05zUE5LV01OZHRNZnlDbXRvMVI3bURzZ1VLUU95NW9uaEUwazJhcEptaW5VUUNfcEVuZFhLNW9uUlBr?oc=5",
-    "sourceUrl": "https://www.arunews.com",
-    "excerpt": "",
-    "date": "2026-12-09"
-   },
-   {
     "publisher": "디벨로퍼뉴스",
     "title": "도화우성, ‘마포 핵심 입지’ 구역지정 임박 …일반분양 20%·17억대 분담금 부담",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMXFqVFNWVlVxSWJWanduLWtWMi1Nb2xITlp4MjRwVmE2ZEZwTUs1czBIcDBvYlJlT0dhY3BxODVvM3NTNEpnbkZuNm1DNVo4ZFhSU21PU0t0WHJzQUtMRE1Mdlp2SkZq?oc=5",
@@ -246,12 +238,20 @@
     "date": "2026-12-03"
    },
    {
-    "publisher": "서울파이낸스",
-    "title": "재건축 대안 떠오른 리모델링···건설사, 수주 경쟁 가열",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVDZ1cTE2MW5UcGp2T0xnQWxkeVRDNVR0U2FwanlmdG5vOHZUX1E1Q2pXbmNKYVhPTTJUQjc0WVZhRy1KMFYySDhESWtfWDNKZTV1UUc0eDAxV1hRa1lfbW9ERkdUMFRCU3c?oc=5",
-    "sourceUrl": "https://www.seoulfn.com",
+    "publisher": "서울경제",
+    "title": "규제 완화에 리모델링 기지개…건설사도 시장 공략 속도[집슐랭]",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vVEl4aGJCNXRGWDQ2VVUyc1I4QVYyU1RGQm9wWUJ6U04wZlJZdDNSQmVacl9KUXhWQWxmY2FKSVYxX2JicXhmN3ZiQ01XdE1nMGfSAVNBVV95cUxPN2gxMW5FNjNrZVBvQUpWQWVsUzNtQ0VnbXFWdkZST3NRZDNaREhQMzAtUlBJcTJxOUtJcDd2eG03WWh5dFhFeW85WF9uNVJDOFhCZw?oc=5",
+    "sourceUrl": "https://www.sedaily.com",
     "excerpt": "",
-    "date": "2026-12-02"
+    "date": "2026-10-26"
+   },
+   {
+    "publisher": "비즈니스플러스",
+    "title": "[요즘 부동산+/㉟]재건축 끝에 수억원 고지서…'환수냐 공급 위축이냐' 시장의 셈법 달라진다",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbE44em5TZTQxV1BPbVk5a3BtNHdZM2t3M1E5blNWQUUzZkdwcEh2TWYxeE8waWFpWkFKYV8tNk84SU1aWXV0U1o3QUdBMUotdTVUMlRwdGtwZW5UNENLZS13bE14eTRaNWhGcloxaw?oc=5",
+    "sourceUrl": "https://www.businessplus.kr",
+    "excerpt": "",
+    "date": "2026-11-25"
    }
   ],
   "loan": [
@@ -440,12 +440,12 @@
     "date": "2026-10-31"
    },
    {
-    "publisher": "조선일보",
-    "title": "정부는 ‘앞당긴다’ 했는데… 3기 신도시 최대 사업지 또 입주 지연",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMllWS1pfRTRnd3M2N0JmSEI5cVd0RlJZWUxyZkVreXR0RGdsZHF2azZfWEREN21OQk42azhMNWduQjJzZk53azJtTFFPODFuU3hTRGhBODdKalMwNTBLclpEay0zZzJNS0paYnlMUmlZQmxrUVVhYU15SXd0YUd0N2xFMFd5Y3k2?oc=5",
-    "sourceUrl": "https://www.chosun.com",
+    "publisher": "한겨레",
+    "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN2p0dVFIbXlVTUs3M0RfYTNWT1JndkkxTkg1RGlFX042LUl3VkEwOGV5Z09zQzRhVkdHMVIweFZReE1xY0QyV0s3NGlwWE1sLTB4b2pFUl81eS1wcWVnNFdUNFhmNFVj?oc=5",
+    "sourceUrl": "https://www.hani.co.kr",
     "excerpt": "",
-    "date": "2026-11-10"
+    "date": "2026-12-02"
    },
    {
     "publisher": "파이낸셜뉴스",
@@ -456,12 +456,12 @@
     "date": "2026-11-14"
    },
    {
-    "publisher": "한겨레",
-    "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN2p0dVFIbXlVTUs3M0RfYTNWT1JndkkxTkg1RGlFX042LUl3VkEwOGV5Z09zQzRhVkdHMVIweFZReE1xY0QyV0s3NGlwWE1sLTB4b2pFUl81eS1wcWVnNFdUNFhmNFVj?oc=5",
-    "sourceUrl": "https://www.hani.co.kr",
+    "publisher": "조선일보",
+    "title": "정부는 ‘앞당긴다’ 했는데… 3기 신도시 최대 사업지 또 입주 지연",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMllWS1pfRTRnd3M2N0JmSEI5cVd0RlJZWUxyZkVreXR0RGdsZHF2azZfWEREN21OQk42azhMNWduQjJzZk53azJtTFFPODFuU3hTRGhBODdKalMwNTBLclpEay0zZzJNS0paYnlMUmlZQmxrUVVhYU15SXd0YUd0N2xFMFd5Y3k2?oc=5",
+    "sourceUrl": "https://www.chosun.com",
     "excerpt": "",
-    "date": "2026-12-02"
+    "date": "2026-11-10"
    }
   ]
  }
