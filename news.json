@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T02:59:33.779Z",
+ "generatedAt": "2026-12-10T22:40:31.238Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -28,20 +28,20 @@
     "date": "2026-11-30"
    },
    {
+    "publisher": "매일일보",
+    "title": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
+    "sourceUrl": "https://www.m-i.kr",
+    "excerpt": "",
+    "date": "2026-12-10"
+   },
+   {
     "publisher": "https://www.thedailyeconomy.kr/",
     "title": "금리 인상 앞둔 부동산 시장…집값 상승론과 조정론 ‘팽팽’",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE84NFNhcGk0ai1pcWZ1MlBOWG9ZMGxqYmp4a3pCREMwdThqeXljSkJ4WEFKX1JkSXp1Qi1EMGthVlpWcDNaSVVKam40MEV3djNtQnotZDRRYTRkUDVPdXQ2bnNVV3pnSjF1UkVuRDVLTWU?oc=5",
     "sourceUrl": "https://www.thedailyeconomy.kr",
     "excerpt": "",
     "date": "2026-11-24"
-   },
-   {
-    "publisher": "KB Think",
-    "title": "고금리 시대 다시 오나, 2027년 부동산시장을 바라보는 눈",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nXzc3OTYzU0Y1RXZvQ1RtaEIxM3NRUGVVZ0l1cXlIS1U2YTNIWWRNN29FcDlYUzloTk9tZ3dfaENHcHNISWdEc2Z4RGVPMWhZRUtlZU8yOUQ5anRyNUowN0VWcjA?oc=5",
-    "sourceUrl": "https://kbthink.com",
-    "excerpt": "",
-    "date": "2026-11-27"
    }
   ],
   "supply": [
@@ -120,12 +120,12 @@
     "date": "2026-11-04"
    },
    {
-    "publisher": "동아일보",
-    "title": "국회 재경위 “종부세율 올리면 세입자에 稅부담 전가 가능성”",
-    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1reVVjZ1JMajZHZkp1cE9vNEoxOG1DR3ZGQXE1ekJCUksyeU1PaF8wejZjVHB0VzZ2MDZXMVZmOGRTdlVRS1pZaHdIaGVXOXJjTE82LVFJeUxuS1prclhWSmVianh5bWRwRzlYWTFseE5Yb2ptZHfSAWZBVV95cUxOYU11T0V0NkJtU1BXM0twUVgxb2F6cGx1cGdnZlBRRUVkZy04aVYtLXZ5WU9QMVZwdnVDQTRPY1lMN1UtYzVremRSbmdEWUplc1RfU1E3RUREZ0NfMDgwdlhjajhTVmc?oc=5",
-    "sourceUrl": "https://www.donga.com",
+    "publisher": "더메디컬",
+    "title": "[칼럼] 부동산은 살아 있다",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WRW5iRnNOVXhzN1ZqV3NfZUhPbUFhaWk1ckxCN09mT3B5Z01Yc0hWdXVYWnZ0SFExczVRcnYzMGEzYTRoRHVkWHNoNEVIbGhJbUdqaWE4TXU1UXFHczhVdFZmVjBoVm9oaFHSAW5BVV95cUxNXzhIR0JDLXkzOXo1Tldob2FobG5HTFYybG9fNk5kd2JnLWIxQndtQlkxOU5EV0RIWkE3bG1hdVExSlVfNWdLSjlFVHluYURETjNwaDhtMUxXc1dJb0NPVWpMZlVpNUwxVnFSd01Sdw?oc=5",
+    "sourceUrl": "https://www.themedical.kr",
     "excerpt": "",
-    "date": "2026-10-26"
+    "date": "2026-11-07"
    }
   ],
   "stat": [
@@ -222,6 +222,14 @@
     "date": "2026-11-20"
    },
    {
+    "publisher": "한국주택경제신문",
+    "title": "“재건축은 시간이 곧 비용… 외형 확대보다 실익 우선할 것”",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1hTzkzdzdvUWlMTDBFSGhZMFFZT2t2X194UXBRMkhvQmhkUVk1S05zUE5LV01OZHRNZnlDbXRvMVI3bURzZ1VLUU95NW9uaEUwazJhcEptaW5VUUNfcEVuZFhLNW9uUlBr?oc=5",
+    "sourceUrl": "https://www.arunews.com",
+    "excerpt": "",
+    "date": "2026-12-09"
+   },
+   {
     "publisher": "디벨로퍼뉴스",
     "title": "도화우성, ‘마포 핵심 입지’ 구역지정 임박 …일반분양 20%·17억대 분담금 부담",
     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZMXFqVFNWVlVxSWJWanduLWtWMi1Nb2xITlp4MjRwVmE2ZEZwTUs1czBIcDBvYlJlT0dhY3BxODVvM3NTNEpnbkZuNm1DNVo4ZFhSU21PU0t0WHJzQUtMRE1Mdlp2SkZq?oc=5",
@@ -238,14 +246,6 @@
     "date": "2026-12-03"
    },
    {
-    "publisher": "서울경제",
-    "title": "규제 완화에 리모델링 기지개…건설사도 시장 공략 속도[집슐랭]",
-    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5vVEl4aGJCNXRGWDQ2VVUyc1I4QVYyU1RGQm9wWUJ6U04wZlJZdDNSQmVacl9KUXhWQWxmY2FKSVYxX2JicXhmN3ZiQ01XdE1nMGfSAVNBVV95cUxPN2gxMW5FNjNrZVBvQUpWQWVsUzNtQ0VnbXFWdkZST3NRZDNaREhQMzAtUlBJcTJxOUtJcDd2eG03WWh5dFhFeW85WF9uNVJDOFhCZw?oc=5",
-    "sourceUrl": "https://www.sedaily.com",
-    "excerpt": "",
-    "date": "2026-10-26"
-   },
-   {
     "publisher": "비즈니스플러스",
     "title": "[요즘 부동산+/㉟]재건축 끝에 수억원 고지서…'환수냐 공급 위축이냐' 시장의 셈법 달라진다",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbE44em5TZTQxV1BPbVk5a3BtNHdZM2t3M1E5blNWQUUzZkdwcEh2TWYxeE8waWFpWkFKYV8tNk84SU1aWXV0U1o3QUdBMUotdTVUMlRwdGtwZW5UNENLZS13bE14eTRaNWhGcloxaw?oc=5",
@@ -256,6 +256,14 @@
   ],
   "loan": [
    {
+    "publisher": "금융위원회",
+    "title": "알림마당",
+    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZy0xYk5PdUtoajVreVdSQy1kR0lYOTNDNXhIYXJ0RklZR01IcnBDeVRFTUxldGpOcnpqaVZGMURoRThqWm9uMVlIaWFLTHpYYUJ3bXBuRVVlUFltd0ZJWmd1X0R6Vl9OelVRRzVsQnB2OUg1UlZNc3I1eXZIUU1zRWMxTHAzZmZxNTNxc1hnZkZmVl9GWFp4QXhwdGtXY3BW?oc=5",
+    "sourceUrl": "https://www.fsc.go.kr",
+    "excerpt": "",
+    "date": "2026-12-10"
+   },
+   {
     "publisher": "한국경제",
     "title": "주담대 월급의 OO% 이하로 받으세요 | 연수원",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9sUEV2bWgyM20xZU5idWJMUk5QUERwcVV1Q24zWjI1a1VvMGNuc1pCUlhUYjdmU3pmeldRejNFZDByQVZFU3hyaGp6cHhIRU41dWJoblFDdlU2dw?oc=5",
@@ -265,8 +273,8 @@
    },
    {
     "publisher": "Chosunbiz",
-    "title": "신용 1등급자도 정책 대출 못 갚아… 연체자 수 3년새 2.5배로 급증",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQU1lqZ0JCRmhhcnRISFU1d3U5M2FKZ3liZ0d4UlZSOEh2ZTJoRHpsZGNNSkxUV01zNVMzYURYOEJQNlRWdXZFZmJ2alZSWmpFelRqZG1KcGo3UUJfUWVHU21HblZtQjVnbV9SNWtnX0FhbFBVQ2d3U2p6bHliWnZpV3dKYVlodDkt0gGcAUFVX3lxTE5VR0tFbno1TDJTM2J1Z1ppQlhsYXE0aDFiZFhHZTdLMUVtMWQ1b3ktQmhWSWNxeUk3VXduZ3psdE1LczZYTDg3X3Y5TThPUHg2bk1adVN1NlpCSjQwUUZ2UHhxZlNDeHlpOE5hSlV0eF9JaFR2VmRrMEZ3MzRFajZXZ3N1UnRYdWFZd2dOYmxMNGkxNUkwT2dKdnBjYQ?oc=5",
+    "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때 연체액은 3배로 늘어",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQS0Nxcl94RkYtdEx3YnZ1em43bFNhTXYtZVhfQ096WGNGUi03T2U2MEJVckRfbGs5d0NDTnFKOEpEajJMZjdqLXU2T05NbEdsNThRX2pib0dwRURfSW0yTVJ5UWc3dTQ1c003OV9va21PeVIxMUhjcnVnbVBZV2lTUUV4blJKNmVP0gGcAUFVX3lxTE9nN2VFLUEyZWxPdGdxWUVaOFFPc3BjRFBQeXVrd1dzYkUtWDhiNEcxYXJQUzMzM2lUYTZsanFmZHhORGFMU3djblJCNEQ1bEVaX005Wktvb09hd3BNcDBVQ2NjUnJPS1hfTUR1TnNVM2tBbEQ0UlgxNHY3dl9pU2ZpVVZsbHpYOFd5QnI2OUoxSDZ0ZE9ZalNVTUNJSw?oc=5",
     "sourceUrl": "https://biz.chosun.com",
     "excerpt": "",
     "date": "2026-12-07"
@@ -286,14 +294,6 @@
     "sourceUrl": "https://www.fnnews.com",
     "excerpt": "",
     "date": "2026-10-30"
-   },
-   {
-    "publisher": "Chosunbiz",
-    "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때 연체액은 3배로 늘어",
-    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZzdlRS1BMmVsT3RncVlFWjhRT3NwY0RQUHl1a3dXc2JFLVg4YjRHMWFyUFMzMzNpVGE2bGpxZmR4TkRhTFN3Y25SQjRENWxFWl9NOVpLb29PYXdwTXAwVUNjY1JyT0tYX01EdU5zVTNrQWxENFJYMTR2N3ZfaVNmaVVWbGx6WDhXeUJyNjlKMUg2dGRPWWpTVU1DSUvSAZwBQVVfeXFMT2c3ZUUtQTJlbE90Z3FZRVo4UU9zcGNEUFB5dWt3V3NiRS1YOGI0RzFhclBTMzMzaVRhNmxqcWZkeE5EYUxTd2NuUkI0RDVsRVpfTTlaS29vT2F3cE1wMFVDY2NSck9LWF9NRHVOc1Uza0FsRDRSWDE0djd2X2lTZmlVVmxselg4V3lCcjY5SjFINnRkT1lqU1VNQ0lL?oc=5",
-    "sourceUrl": "https://biz.chosun.com",
-    "excerpt": "",
-    "date": "2026-12-07"
    }
   ],
   "presale": [
@@ -330,12 +330,12 @@
     "date": "2026-12-08"
    },
    {
-    "publisher": "매일경제",
-    "title": "“60억 반포 아파트도 ‘미달 흑역사’ 있었다”…청약 부진 단지들 다시볼까",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxRXVMdkxvU2c5emlBT2dsMHpOVzhVYmo2Q2laMEdwbElabUtyMG9UUVl0QllSM1VaWjNMUFFoQmJtS3I4X2gteUJ3Y1RwSlVjOGxzb094OEk?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
+    "publisher": "땅집고",
+    "title": "84점 만점 통장 등장한 '그 아파트', 악성 미분양 단지 됐다고?",
+    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBsdjdqaHh4WkxtVWkwaTVySHRXeEpiOWphaFZmVW5odlZZdjhURDYwU1U2bmhuZ2I1UXFPTnluS2FLN1VtdHNOX21JQW0wUUhETjdMWmJiRmpldHBlXzlJY2NKZERaa2FfS0lYa0lmVzRRVFNoakhOUzVHalNwUHPSAXNBVV95cUxOdkxEdzgtOXVEankyVWhlay1namV2VnVPMDRvNW1LOXREZllSM0NYTnFIcWJEekNkRFM2aElaMVFwQWVSUm9sOE9BeXZTeThXQXFiTzd0REpEREdmY3p1TDd1eS14eEVqWWxlNHVkNTdHbGxN?oc=5",
+    "sourceUrl": "https://realty.chosun.com",
     "excerpt": "",
-    "date": "2026-11-14"
+    "date": "2026-10-31"
    }
   ],
   "gtx": [
