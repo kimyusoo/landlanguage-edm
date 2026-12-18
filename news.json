@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T05:21:16.490Z",
+ "generatedAt": "2026-12-18T12:43:31.678Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -36,12 +36,12 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "KB Think",
-    "title": "고금리 시대 다시 오나, 2027년 부동산시장을 바라보는 눈",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nXzc3OTYzU0Y1RXZvQ1RtaEIxM3NRUGVVZ0l1cXlIS1U2YTNIWWRNN29FcDlYUzloTk9tZ3dfaENHcHNISWdEc2Z4RGVPMWhZRUtlZU8yOUQ5anRyNUowN0VWcjA?oc=5",
-    "sourceUrl": "https://kbthink.com",
+    "publisher": "조세금융신문",
+    "title": "[이슈체크] 서울 아파트 거래 반토막…금리 인상에 집값 상승세 꺾일까",
+    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MVEycVE5TlVjSTl5cmRmcnB6Snh2b1JlT2NCdGoxeUdjR3FCdm03aFpWdEFuTUNSNlNIUWJiZEpMeHI4M0JWVEZINEpHQldfQUM2ekI2VFVkeTRpWl8yZm5sTQ?oc=5",
+    "sourceUrl": "https://www.tfmedia.co.kr",
     "excerpt": "",
-    "date": "2026-11-27"
+    "date": "2026-11-26"
    }
   ],
   "supply": [
@@ -50,6 +50,14 @@
     "title": "내년 수도권 공공주택 5만 6000호 모집…최근 5년 평균의 2배",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ya2pYMUFpbUZKa3Z0Y0ZqMVdGdExHRk9ld01kRDlITU1lZFVLS2hSQmNrd2F5LVhpal9PYVNnbGNuS1FqZklrTGg0QzNWajJiQlZTUnZ5RWtjWVFGV2laRlRYTTE2WER1QmxyTg?oc=5",
     "sourceUrl": "https://www.korea.kr",
+    "excerpt": "",
+    "date": "2026-11-26"
+   },
+   {
+    "publisher": "한겨레",
+    "title": "내년 수도권 공공주택 5만6천가구 공급…올 전망치보다 44% 늘어",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LWncteXd0ckZGa1lzNUVCaGZvdS1QdGZQR09aRDJaNzRwa0w2eTQ1WmZKa3NaX3BTTDVtWldobXFudzRkSFI4Z0lNQUFQM3JDR3RVc05VdnJOQzVSTVAyQXlRMW12b1V0d3psc1pVdFRmdw?oc=5",
+    "sourceUrl": "https://www.hani.co.kr",
     "excerpt": "",
     "date": "2026-11-26"
    },
@@ -76,25 +84,9 @@
     "sourceUrl": "https://news.mtn.co.kr",
     "excerpt": "",
     "date": "2026-11-07"
-   },
-   {
-    "publisher": "경기일보",
-    "title": "정부, 내년 수도권 공공주택 5만6천가구 입주자 모집…5년 평균 두 배",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BQjBzZ2E5ZFRMZEg2aE9XSjcwUDNUNWEwNkhacmdOeE04WWY2WWlUcjlIdnBDOVRrX2ZBSlYyRzI1U1BpTTRsRllmQ0w1dFQzM2FaYUdHOXJLSkU?oc=5",
-    "sourceUrl": "https://www.kyeonggi.com",
-    "excerpt": "",
-    "date": "2026-11-26"
    }
   ],
   "tax": [
-   {
-    "publisher": "매일경제",
-    "title": "실거주 아니면 껑충 뛰는 ‘세부담’…꼬이는 부동산 세제개편안 셈법은",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5BeXVOc3pMejV5Rm1NaHlJSGQtdTR5MEcxQ216Q1c1cGFoTzZjYVYwSldXcFUzSnN4SERqQ3pBZ3V4TzNGUHFPSDlWUW1QWlBvend0VFc2UE0?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-11-03"
-   },
    {
     "publisher": "이로운넷",
     "title": "종부세, '몇 채'가 아니라 '얼마'에 매긴다...실거주 중심 부동산세 개편",
@@ -126,17 +118,17 @@
     "sourceUrl": "https://www.newsis.com",
     "excerpt": "",
     "date": "2026-12-01"
+   },
+   {
+    "publisher": "매일경제",
+    "title": "종부세·양도세 개편 앞둔 집주인들…실거주는 버티고 은퇴자는 매물 내놓나",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcEZiVkp4eTY2OUZxNmdHOWVHdXNSaVBNZmVycTQ1N3FDaUhQYkl1eGVFSjVSLTVESkFEOWcwUjhlVmJvT0dQVkRkR29BVnlreUJIdEtEYW8?oc=5",
+    "sourceUrl": "https://www.mk.co.kr",
+    "excerpt": "",
+    "date": "2026-12-09"
    }
   ],
   "stat": [
-   {
-    "publisher": "브릿지경제",
-    "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
-    "sourceUrl": "https://www.viva100.com",
-    "excerpt": "",
-    "date": "2026-12-13"
-   },
    {
     "publisher": "머니투데이",
     "title": "집값 잡혔다는데 빌라마저 뛴다…거래절벽이 만든 통계의 착시",
@@ -146,20 +138,28 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "한국일보",
-    "title": "이 대통령, 어떤 통계 본 걸까... \"놀라울 정도로 집값 떨어졌다\"는데 서울 90주째 상승",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBSdGxuZUk4cURDd0VjRjFoeWhUdUF4MlNrbWk1UlVIalNmMVMyeFN0eHBtMEF5WWRrUTkxSWp5TVQ0V2lrRFIwX3dpVXRhZy13cWdGSFVPTW80QUI5aWQ4ejVleXIyeWZKelJzenZR0gFzQVVfeXFMTVo1TTRHVVF5U2VkbkI1S1NCUFYyZll3cHp5dzBqVTBDN2J5Z0liWTBOdWJTdFU1Y043M29aQWhGZmpwcmxSU2lBekRfUnFzalVsVHJoTFRnMlZQVlEwa3g0a3dJRmhlbl9yem1kbDIzWEdpQQ?oc=5",
-    "sourceUrl": "https://www.hankookilbo.com",
+    "publisher": "뉴스1",
+    "title": "90주 상승에 가려진 '숫자들'…李대통령이 객관적 통계 강조한 이유",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uR21IQ0ZNWVRKcklZUmRyU3lHYkxJOWVtT1dzUDlmY2hZZlp2MzhSeGxFT2NiaW45bFZzSlJ2V0t6YXIwYjNDU2tHQ3d1dUpmY3lBeHlFdkZMQUk?oc=5",
+    "sourceUrl": "https://www.news1.kr",
     "excerpt": "",
-    "date": "2026-11-03"
+    "date": "2026-11-04"
    },
    {
     "publisher": "매일경제",
     "title": "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54dHR0WkFJNFZ0d0dVSk9FZkFScDdqSDhBNUswS0tDYk1DbHRSOHQwMXJSQXJ4OUJCck00MHlnemUya2h1czlsLWoyWnNRcTBkZUtaNVVVRUs?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9raFRpbjAyMl9rVDZPWEtybHdYQ213MEVHRXdTMGNuUGN0eWhtb2tiMzBFSmhBZDIzMTlXbUJ0bjRUNmtTdjJpdmxNZHZIMDN0WnFWQ3dzN2FaNjFCYjJDOE16ZENfcFBsdWhKU2EzSmREUQ?oc=5",
+    "sourceUrl": "https://re.mk.co.kr",
     "excerpt": "",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "브릿지경제",
+    "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
+    "sourceUrl": "https://www.viva100.com",
+    "excerpt": "",
+    "date": "2026-12-13"
    },
    {
     "publisher": "https://www.seoulilbo.co.kr/",
@@ -416,6 +416,14 @@
     "date": "2026-11-25"
    },
    {
+    "publisher": "파이낸셜뉴스",
+    "title": "8년 기다렸는데 분양가 40%↑…3기 신도시 청약, 지금도 기회일까 [집 나와라 뚝딱!]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SE56Z3QzMDhmRGZET0x5WEdYeHFZWnJCZzIyWThWeUJ6UTdXcjZyMjVUQVJReFlRQ2FHSkFoWHo1MUo3VTduN2N1QnBQUWdEanEzOVp4ZGI5UQ?oc=5",
+    "sourceUrl": "https://www.fnnews.com",
+    "excerpt": "",
+    "date": "2026-11-14"
+   },
+   {
     "publisher": "조선일보",
     "title": "정부는 ‘앞당긴다’ 했는데… 3기 신도시 최대 사업지 또 입주 지연",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMllWS1pfRTRnd3M2N0JmSEI5cVd0RlJZWUxyZkVreXR0RGdsZHF2azZfWEREN21OQk42azhMNWduQjJzZk53azJtTFFPODFuU3hTRGhBODdKalMwNTBLclpEay0zZzJNS0paYnlMUmlZQmxrUVVhYU15SXd0YUd0N2xFMFd5Y3k2?oc=5",
@@ -432,20 +440,12 @@
     "date": "2026-11-18"
    },
    {
-    "publisher": "파이낸셜뉴스",
-    "title": "8년 기다렸는데 분양가 40%↑…3기 신도시 청약, 지금도 기회일까 [집 나와라 뚝딱!]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SE56Z3QzMDhmRGZET0x5WEdYeHFZWnJCZzIyWThWeUJ6UTdXcjZyMjVUQVJReFlRQ2FHSkFoWHo1MUo3VTduN2N1QnBQUWdEanEzOVp4ZGI5UQ?oc=5",
-    "sourceUrl": "https://www.fnnews.com",
+    "publisher": "한겨레",
+    "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN2p0dVFIbXlVTUs3M0RfYTNWT1JndkkxTkg1RGlFX042LUl3VkEwOGV5Z09zQzRhVkdHMVIweFZReE1xY0QyV0s3NGlwWE1sLTB4b2pFUl81eS1wcWVnNFdUNFhmNFVj?oc=5",
+    "sourceUrl": "https://www.hani.co.kr",
     "excerpt": "",
-    "date": "2026-11-14"
-   },
-   {
-    "publisher": "아시아투데이",
-    "title": "3기 신도시 땅 닦는 데만 766억 더…분양가 또 오르나",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mb0tRSG9uTG1sMFVsZ2JYd0lTejhzeldMeU5vTjA3RVBxa3ZSOUp6U1I5dVAyaGEzLUx2MVhneGlLcTNPcU5sUkxSR0FWMWRwdy0wNXQ3WF9mWHRDLUpBTC1aV0hMV3B3V3JBTzJB?oc=5",
-    "sourceUrl": "https://www.asiatoday.co.kr",
-    "excerpt": "",
-    "date": "2026-12-08"
+    "date": "2026-12-02"
    }
   ]
  }
