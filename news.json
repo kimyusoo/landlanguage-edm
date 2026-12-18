@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T22:03:59.137Z",
+ "generatedAt": "2026-12-18T05:21:16.490Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -36,12 +36,12 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "https://www.thedailyeconomy.kr/",
-    "title": "한국은행, 기준금리 3.25% 인상…올해 세 번째 인상",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RazZRZl9DaTJMalZ1OEZxblFRTWNJSmxxdW0wNmVjRUdKLWVSd0FJUEZfUlNneU1wZDFZSXZhTExyOFZ4N3hSLWhDUWNVWmNFRy0xRmhtbXVIaVd1UFBrVHZWN3Y3OW9oOUhSNV85MWU?oc=5",
-    "sourceUrl": "https://www.thedailyeconomy.kr",
+    "publisher": "KB Think",
+    "title": "고금리 시대 다시 오나, 2027년 부동산시장을 바라보는 눈",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nXzc3OTYzU0Y1RXZvQ1RtaEIxM3NRUGVVZ0l1cXlIS1U2YTNIWWRNN29FcDlYUzloTk9tZ3dfaENHcHNISWdEc2Z4RGVPMWhZRUtlZU8yOUQ5anRyNUowN0VWcjA?oc=5",
+    "sourceUrl": "https://kbthink.com",
     "excerpt": "",
-    "date": "2026-11-29"
+    "date": "2026-11-27"
    }
   ],
   "supply": [
@@ -258,18 +258,10 @@
    {
     "publisher": "금융위원회",
     "title": "알림마당",
-    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZy0xYk5PdUtoajVreVdSQy1kR0lYOTNDNXhIYXJ0RklZR01IcnBDeVRFTUxldGpOcnpqaVZGMURoRThqWm9uMVlIaWFLTHpYYUJ3bXBuRVVlUFltd0ZJWmd1X0R6Vl9OelVRRzVsQnB2OUg1UlZNc3I1eXZIUU1zRWMxTHAzZmZxNTNxc1hnZkZmVl9GWFp4QXhwdGtXY3BW?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zTWc2SFFqblBMNWRubGt3ZlB4d0gzcGhOSHhEWG5aWVUyaWNGbE0zS2pFUnlEUFpIWTF6aDF3RjlRUE83a0F3X0l6Ulk?oc=5",
     "sourceUrl": "https://www.fsc.go.kr",
     "excerpt": "",
     "date": "2026-12-10"
-   },
-   {
-    "publisher": "조선일보",
-    "title": "신용 1등급자도 정책 대출 못 갚아… 연체자 수 3년새 2.5배로 급증",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVF9URjVyaVZqMjhrTXdROEw0blhjVlhUSm5pOUItdGY5eGprWEtGVnYwaDc1VUl4RU45blRTQlZHNDItbmFpRzhMNFZRbDRhZkdkQjQ0RFg2TzU0aVNHRWhIbWJNblJiTl9abTE4dm1NZGRBSmN1MExReWFSLXVvUjdQeVljSXlEbjB3?oc=5",
-    "sourceUrl": "https://www.chosun.com",
-    "excerpt": "",
-    "date": "2026-12-08"
    },
    {
     "publisher": "한국경제",
@@ -278,6 +270,14 @@
     "sourceUrl": "https://www.hankyung.com",
     "excerpt": "",
     "date": "2026-11-10"
+   },
+   {
+    "publisher": "조선일보",
+    "title": "신용 1등급자도 정책 대출 못 갚아… 연체자 수 3년새 2.5배로 급증",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVF9URjVyaVZqMjhrTXdROEw0blhjVlhUSm5pOUItdGY5eGprWEtGVnYwaDc1VUl4RU45blRTQlZHNDItbmFpRzhMNFZRbDRhZkdkQjQ0RFg2TzU0aVNHRWhIbWJNblJiTl9abTE4dm1NZGRBSmN1MExReWFSLXVvUjdQeVljSXlEbjB3?oc=5",
+    "sourceUrl": "https://www.chosun.com",
+    "excerpt": "",
+    "date": "2026-12-08"
    },
    {
     "publisher": "리얼캐스트",
