@@ -1,16 +1,8 @@
 {
- "generatedAt": "2026-12-18T21:58:14.353Z",
+ "generatedAt": "2026-12-19T05:10:11.180Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
-   {
-    "publisher": "연합뉴스",
-    "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ2YyS1dEUGpuckFmSTBVWWFMN2lseHNmMndKdWtsUXN0VEFRVkpIdXZZS3FlM1A1UUY4NEM4OFB0MVJMWlRpRjBYR1labEJINGoyeTAwdmtBeXc?oc=5",
-    "sourceUrl": "https://www.yna.co.kr",
-    "excerpt": "",
-    "date": "2026-11-30"
-   },
    {
     "publisher": "매일경제",
     "title": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
@@ -34,6 +26,14 @@
     "sourceUrl": "https://www.mt.co.kr",
     "excerpt": "",
     "date": "2026-11-26"
+   },
+   {
+    "publisher": "연합뉴스",
+    "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yZ2YyS1dEUGpuckFmSTBVWWFMN2lseHNmMndKdWtsUXN0VEFRVkpIdXZZS3FlM1A1UUY4NEM4OFB0MVJMWlRpRjBYR1labEJINGoyeTAwdmtBeXc?oc=5",
+    "sourceUrl": "https://www.yna.co.kr",
+    "excerpt": "",
+    "date": "2026-11-30"
    },
    {
     "publisher": "조세일보",
@@ -138,12 +138,12 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "브릿지경제",
-    "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
-    "sourceUrl": "https://www.viva100.com",
+    "publisher": "뉴스1",
+    "title": "90주 상승에 가려진 '숫자들'…李대통령이 객관적 통계 강조한 이유",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5uR21IQ0ZNWVRKcklZUmRyU3lHYkxJOWVtT1dzUDlmY2hZZlp2MzhSeGxFT2NiaW45bFZzSlJ2V0t6YXIwYjNDU2tHQ3d1dUpmY3lBeHlFdkZMQUk?oc=5",
+    "sourceUrl": "https://www.news1.kr",
     "excerpt": "",
-    "date": "2026-12-13"
+    "date": "2026-11-04"
    },
    {
     "publisher": "매일경제",
@@ -180,20 +180,20 @@
     "date": "2026-11-05"
    },
    {
-    "publisher": "이모작뉴스",
-    "title": "집주인은 월세 받고, 세입자는 전세로 산다…‘전월세 안심신탁’ 첫발",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0eEhiUExRNkNwdFI5c3FWaHY0VUNWOTFPRjdsVDQ1d3B4Q2RabVlWRUNBTk9wTkxjY1ZPRXpSVDNMQmVwcHJ4TEt5OU1hSFRETGdyZzZxODN0d210a3lmOGdaTkZLZ0R60gFsQVVfeXFMTmVQS0l6a2dUTG1aOGdEY05wTTJmUkdna0VLRlBDUFNKODFGVUJZZTlrenVWNGFYYlpfbHVnamhtUEd0aENiM1dDTUFhRGpCVEtsbDVCekJpa0lSYldFZlRDRldsTmlqbHFHczND?oc=5",
-    "sourceUrl": "http://www.emozak.co.kr",
-    "excerpt": "",
-    "date": "2026-11-06"
-   },
-   {
     "publisher": "땅집고",
     "title": "전세금 HUG에 맡기면 월세 0원…정부, '전월세 안심신탁' 첫 모집",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA1YmtDUWt2TXQybmFfR196MzQ4QUZVV1JvN1MyWURvekZYVnVUV3BCM2lZV2lGQzZLU0lxYVdrQnE3TWNxeG9qRFI1UXh5UkxXZ0J2LXYzQ2ZvU0FsQzF2R1BBUnRPWVlvM2dDUUFtX2lrMzZrZk92QndRT1BSSk3SAXNBVV95cUxQZlZuYkIxM200S0p4U0FQYTlYYzByYzctNkJla1RGdmpZRTh0MGlVRUF2TVk0b3pfRldTZjRDUG5oT1hSUWNFM3BSUm51eHpacUxkVlZzekJHT1VNTDNoSGpJeURiTzRTY0R6MG9qZ2lsOVJr?oc=5",
     "sourceUrl": "https://realty.chosun.com",
     "excerpt": "",
     "date": "2026-11-04"
+   },
+   {
+    "publisher": "이모작뉴스",
+    "title": "집주인은 월세 받고, 세입자는 전세로 산다…‘전월세 안심신탁’ 첫발",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0eEhiUExRNkNwdFI5c3FWaHY0VUNWOTFPRjdsVDQ1d3B4Q2RabVlWRUNBTk9wTkxjY1ZPRXpSVDNMQmVwcHJ4TEt5OU1hSFRETGdyZzZxODN0d210a3lmOGdaTkZLZ0R60gFsQVVfeXFMTmVQS0l6a2dUTG1aOGdEY05wTTJmUkdna0VLRlBDUFNKODFGVUJZZTlrenVWNGFYYlpfbHVnamhtUEd0aENiM1dDTUFhRGpCVEtsbDVCekJpa0lSYldFZlRDRldsTmlqbHFHczND?oc=5",
+    "sourceUrl": "http://www.emozak.co.kr",
+    "excerpt": "",
+    "date": "2026-11-06"
    },
    {
     "publisher": "시흥신문",
@@ -222,14 +222,6 @@
     "date": "2026-11-29"
    },
    {
-    "publisher": "포쓰저널",
-    "title": "분담금에 멈춘 중곡아파트..공공재건축으로 돌파구",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9KS3VCSzA2dlUtSk9sNGR1b0hwcENzdWpvN0d4LTctdFlucFphYVJMcVhQdnR4SlUyUURrTkRidkxpVjVPRVFpdWRhU1prRGU2ZGh2Y3lMUE4xT3hzb0JMal9zMGY?oc=5",
-    "sourceUrl": "https://www.4th.kr",
-    "excerpt": "",
-    "date": "2026-12-17"
-   },
-   {
     "publisher": "하우징헤럴드",
     "title": "반포엠브이 리모델링 착공…서초구 첫 수직증축 사례",
     "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GYzFuNVFITldLOXAtLVd6SjRwYV9rZEgxQzNXcUFkSkVraGc2ODBoRUlqVV9OaFh1T2FrQ29GbUhBZllsSVFaOEtueEhJbkFudnBXNGdpZUxqU1loY2syQnVBeUdObXlhYm9YaGh0Nm9hOWM?oc=5",
@@ -252,6 +244,14 @@
     "sourceUrl": "https://www.businessplus.kr",
     "excerpt": "",
     "date": "2026-11-25"
+   },
+   {
+    "publisher": "데일리하우징",
+    "title": "강남구 일원동 한솔아파트 재건축, 957세대 중 중대형 36.1%…조합원분양가 전용 84㎡ 22억4600만원",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9MS19rNVpTc01HYWdQLUJNRWVQRmxKY3RpT1JwdzhtUWVLNjlkUHFjZWhaaTc4Y1g1dHR3OHZHZmRwMGo5MldXNlRhQXZPMmpXUFVvQ0FSUWZ4MkNqMjVfaGN3aFUtckVZTnVQYQ?oc=5",
+    "sourceUrl": "https://www.dailyhousing.kr",
+    "excerpt": "",
+    "date": "2026-11-27"
    }
   ],
   "loan": [
