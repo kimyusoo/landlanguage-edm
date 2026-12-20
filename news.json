@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T12:13:26.902Z",
+ "generatedAt": "2026-12-20T17:20:31.929Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -96,6 +96,14 @@
     "date": "2026-12-11"
    },
    {
+    "publisher": "KB Think",
+    "title": "8·3 세제 개편안 주요 내용과 영향, 처분 전략",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WTlFTWC1rOTYxVkVkMkItV2Vzdlh2U1JrdE1CTTBfWTVNNEhDY3JuZEhtVjBLN0J3Z3JuNnpMRS1OTzYwWjNjWTNPOEY0YzltZ29oT1lwRlhIM2k3c0JKejhQaTM?oc=5",
+    "sourceUrl": "https://kbthink.com",
+    "excerpt": "",
+    "date": "2026-11-10"
+   },
+   {
     "publisher": "한국경제",
     "title": "초고가·비거주 1주택자, 내년 종부세 대폭 늘어난다",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ST2ZwZFRFRFBKd21hbDl1MVpzODJTUDk2dU9HQ0ExaHNTdzdSbV9xdl9sOXpiYW45b21COWF6UFVuc0tHOGczWnNCb3N2dWtEZVMzQmg2cjg2Zw?oc=5",
@@ -110,14 +118,6 @@
     "sourceUrl": "https://www.newsis.com",
     "excerpt": "",
     "date": "2026-12-01"
-   },
-   {
-    "publisher": "KB Think",
-    "title": "8·3 세제 개편안 주요 내용과 영향, 처분 전략",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WTlFTWC1rOTYxVkVkMkItV2Vzdlh2U1JrdE1CTTBfWTVNNEhDY3JuZEhtVjBLN0J3Z3JuNnpMRS1OTzYwWjNjWTNPOEY0YzltZ29oT1lwRlhIM2k3c0JKejhQaTM?oc=5",
-    "sourceUrl": "https://kbthink.com",
-    "excerpt": "",
-    "date": "2026-11-10"
    },
    {
     "publisher": "매일경제",
@@ -345,7 +345,7 @@
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yVTM4VlRVaXFkU1lnQzVIWmM0UlR4ZnVPQkhfOEFwSGYwdlBNcGdUbVdmMGxtanVKUVpjTzZ1MVZ4RXhkLVZPVVU5d1NPWV9fV0t3Y1RXb0s2UQ?oc=5",
     "sourceUrl": "https://www.hankyung.com",
     "excerpt": "",
-    "date": "2026-12-20"
+    "date": "2026-12-19"
    },
    {
     "publisher": "데일리환경",
