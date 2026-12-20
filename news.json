@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T21:16:38.779Z",
+ "generatedAt": "2026-12-20T04:58:18.993Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -148,8 +148,8 @@
    {
     "publisher": "매일경제",
     "title": "“지금 아파트값 떨어졌어요? 올라갔어요?”…엇갈린 서울 매매가 통계 왜",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE54dHR0WkFJNFZ0d0dVSk9FZkFScDdqSDhBNUswS0tDYk1DbHRSOHQwMXJSQXJ4OUJCck00MHlnemUya2h1czlsLWoyWnNRcTBkZUtaNVVVRUs?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00WGpZdUFjMUQ3STktMXdJSkhKa2czSzdCSXVhVVNCVHZmWWhZc25LLVhfNndQSV8taDd6U2Q2LWFOc1Jvd0E?oc=5",
+    "sourceUrl": "https://m.mk.co.kr",
     "excerpt": "",
     "date": "2026-12-08"
    },
@@ -162,12 +162,12 @@
     "date": "2026-11-19"
    },
    {
-    "publisher": "이데일리",
-    "title": "같은 시장·다른 통계…서울 집값을 읽는 법[김효선의 부동산 바로보기]",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOENTZ2NYcHJvbnp2b0Y0VWh1VlJ0ZUpqOEVKRnlrRUNfZlVBN1BNRGRFWWFSZWZfd084SmpFYVdHX0p6YThmWWhzTmhLcE1MbGNCSW1vRGNtSk81Sjc1U19feUVNX2U3QlJVYmdNQTlBeTJFTDFGZ3JpS2RtZDZEeA?oc=5",
-    "sourceUrl": "https://www.edaily.co.kr",
+    "publisher": "브릿지경제",
+    "title": "[집값 변곡점②] 민간 통계 서울 아파트값 상승세 유지…추세적 하락 국면 진입 판단 일러",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90WGh1dWFBak5OSGJxNjF2Y1ppUDZaeVNaM2UxMlVocW1QWEY0QUZraXAzWWQ3eHZYRkZWWHhRMlY1akczVEtUU1p6Z3lnY1lwemNqcVlsMHpNUQ?oc=5",
+    "sourceUrl": "https://www.viva100.com",
     "excerpt": "",
-    "date": "2026-12-11"
+    "date": "2026-12-13"
    }
   ],
   "lease": [
@@ -188,6 +188,14 @@
     "date": "2026-11-06"
    },
    {
+    "publisher": "시흥신문",
+    "title": "연체 걱정·월세 부담 없는 ‘전월세 안심신탁’ 사업 본격화",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OajRXeHNndVRBckZ2TWx6dDlsbVEzUTBBR1VBV2NVZWlLNEJRNlpiaUFUZDM1OGRYbVdMd2RWcndxV2lURVJtaGRQLW1tV2Rmb3RlS0RodV9BQ0FfSXJrS2lfUm9DTnc?oc=5",
+    "sourceUrl": "https://www.shnews.net",
+    "excerpt": "",
+    "date": "2026-11-20"
+   },
+   {
     "publisher": "이로운넷",
     "title": "전세 씨 마르자 월세로 내몰리는 경기도 세입자들",
     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lT1ZaNXlVem40R0FyYmdCNmtHWk9xQjZYbmstbHNKV0dIS05ROWtsc3c1UUl4QThiRGRfOS0tOXVNblFZQzZaREtCX1RQc3pGSEUtcnh2eXJWdkItSG45VkNfbVhKQQ?oc=5",
@@ -202,14 +210,6 @@
     "sourceUrl": "https://www.etoday.co.kr",
     "excerpt": "",
     "date": "2026-12-17"
-   },
-   {
-    "publisher": "네이버 프리미엄콘텐츠",
-    "title": "HUG 안심신탁, 전세 2억 맡기면 집주인에 월 72.5만원 — 연 4.35%의 셈법: 우리 동네 월세 전환율보다 많은가, 세입자는 얼마를 아끼나",
-    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1WRk5CM29ZYmNlTlM5QzNPakhOUkVESGY0ajJ4dmp3LS00TlB6WXRuZDZFUmtQZ2hwNi13YU44b2pzemFPN0h1V1VLTXRLUkZPN3diMEkxd0lrTnkzNkJqZ3RVRmJOaElZa3d1OGNZWElITEZXLWdRaTFxeWQ?oc=5",
-    "sourceUrl": "https://contents.premium.naver.com",
-    "excerpt": "",
-    "date": "2026-11-07"
    }
   ],
   "redev": [
@@ -416,6 +416,14 @@
     "date": "2026-11-25"
    },
    {
+    "publisher": "파이낸셜뉴스",
+    "title": "8년 기다렸는데 분양가 40%↑…3기 신도시 청약, 지금도 기회일까 [집 나와라 뚝딱!]",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SE56Z3QzMDhmRGZET0x5WEdYeHFZWnJCZzIyWThWeUJ6UTdXcjZyMjVUQVJReFlRQ2FHSkFoWHo1MUo3VTduN2N1QnBQUWdEanEzOVp4ZGI5UQ?oc=5",
+    "sourceUrl": "https://www.fnnews.com",
+    "excerpt": "",
+    "date": "2026-11-14"
+   },
+   {
     "publisher": "조선일보",
     "title": "정부는 ‘앞당긴다’ 했는데… 3기 신도시 최대 사업지 또 입주 지연",
     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMllWS1pfRTRnd3M2N0JmSEI5cVd0RlJZWUxyZkVreXR0RGdsZHF2azZfWEREN21OQk42azhMNWduQjJzZk53azJtTFFPODFuU3hTRGhBODdKalMwNTBLclpEay0zZzJNS0paYnlMUmlZQmxrUVVhYU15SXd0YUd0N2xFMFd5Y3k2?oc=5",
@@ -438,14 +446,6 @@
     "sourceUrl": "https://www.hani.co.kr",
     "excerpt": "",
     "date": "2026-12-02"
-   },
-   {
-    "publisher": "파이낸셜뉴스",
-    "title": "8년 기다렸는데 분양가 40%↑…3기 신도시 청약, 지금도 기회일까 [집 나와라 뚝딱!]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SE56Z3QzMDhmRGZET0x5WEdYeHFZWnJCZzIyWThWeUJ6UTdXcjZyMjVUQVJReFlRQ2FHSkFoWHo1MUo3VTduN2N1QnBQUWdEanEzOVp4ZGI5UQ?oc=5",
-    "sourceUrl": "https://www.fnnews.com",
-    "excerpt": "",
-    "date": "2026-11-14"
    }
   ]
  }
