@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T21:35:47.273Z",
+ "generatedAt": "2026-12-21T05:39:07.431Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -88,6 +88,14 @@
   ],
   "tax": [
    {
+    "publisher": "KB Think",
+    "title": "내년부터 달라지는 종합부동산세 및 양도소득세 살펴보기",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA3YVoyLVRQUVVWQVdQU2ZNRjdaaHJLeE5nVUZQUS05OU9xbW05RExURUVOakJ6S1BuWjYtSEx6em1LMnNjb2ppN2ZpVjN3UmtNVmpUZ3MwS2M?oc=5",
+    "sourceUrl": "https://kbthink.com",
+    "excerpt": "",
+    "date": "2026-11-10"
+   },
+   {
     "publisher": "뉴스핌",
     "title": "보유세·양도세 함께 강화하면…세입자 보증금 부담 2.70%↑",
     "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weEJ6dEJCNDQtZFJrN0pCN2w1RXA2MzEyMVZEU2l0WnlWdTBXVUFia21mRHpXV1hrV1BlNVRPSjN6cEZHcl9YV1VZY0ZReDNLNnRrakNyR0M4UG9k?oc=5",
@@ -112,20 +120,12 @@
     "date": "2026-12-01"
    },
    {
-    "publisher": "KB Think",
-    "title": "8·3 세제 개편안 주요 내용과 영향, 처분 전략",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WTlFTWC1rOTYxVkVkMkItV2Vzdlh2U1JrdE1CTTBfWTVNNEhDY3JuZEhtVjBLN0J3Z3JuNnpMRS1OTzYwWjNjWTNPOEY0YzltZ29oT1lwRlhIM2k3c0JKejhQaTM?oc=5",
-    "sourceUrl": "https://kbthink.com",
+    "publisher": "리더스팩트",
+    "title": "[2027 세제｜부동산] 종부세·양도세 실거주 중심으로…세 부담 강화 수위는 낮춰",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFQ09zZzE3UTVqWmthaGhZajJJRVRsQzRmNDhVeHRscTlwN1F5RlcwUWxlUU1Zck42YmRKWHQ5UEFLOTcyZi1aMjBPWUJyUmROLU0yTGpQeFJFaVF0Z1VzSU5BaXV1Q0M4OFozdGh6NA?oc=5",
+    "sourceUrl": "http://www.leadersfact.co.kr",
     "excerpt": "",
-    "date": "2026-11-10"
-   },
-   {
-    "publisher": "매일경제",
-    "title": "종부세·양도세 개편 앞둔 집주인들…실거주는 버티고 은퇴자는 매물 내놓나",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RcEZiVkp4eTY2OUZxNmdHOWVHdXNSaVBNZmVycTQ1N3FDaUhQYkl1eGVFSjVSLTVESkFEOWcwUjhlVmJvT0dQVkRkR29BVnlreUJIdEtEYW8?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-12-09"
+    "date": "2026-12-03"
    }
   ],
   "stat": [
