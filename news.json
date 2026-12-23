@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T13:47:11.589Z",
+ "generatedAt": "2026-12-23T22:55:16.399Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -28,20 +28,20 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "머니투데이",
-    "title": "주담대 금리 15년 만에 최고인데…한은 또 인상, '7% 주담대' 오나",
-    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBLeDQtVkRCM0FyZ1FVY0l3STBpdnJqV0IxVkIxdEFmanY2dUNOSzI1bVNvSnNpUnFXaEZPQUxBU1FYU3lGUTBfWHhQNXd3RDJkNFUxODFoM1FCeVNIdHVkOVdoc2VpLW5uRFdF0gFwQVVfeXFMTjczV0xVS2FKb2xWeVNWenAydGNIczFTVHBGQk1aMktsblE1Z19wTWoydUI3N0o0aFVncEY4Z01CRG1Fb21NRmVwZF9HQ2VHSVcwY3A4NkVPQjZSajM2RlJLelhFYmg4Q1VlTDRmLTF0Yg?oc=5",
-    "sourceUrl": "https://www.mt.co.kr",
-    "excerpt": "",
-    "date": "2026-11-26"
-   },
-   {
     "publisher": "조세일보",
     "title": "한은, 기준금리 인상…물가 둔화에도 근원 압력·금융불균형 경계",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uRFBWb2M1cFFEMllrY0p3bDViSUZKak5fVDRJRDB3UHBpVnpmMkpGTXYyV2QwWGNPRFFMeDBWNmdQQU1vVkdNUV9Pc1JlMTFabVhETUtPTmg5bXgya2FF?oc=5",
     "sourceUrl": "https://m.joseilbo.com",
     "excerpt": "",
     "date": "2026-11-26"
+   },
+   {
+    "publisher": "매일일보",
+    "title": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
+    "sourceUrl": "https://www.m-i.kr",
+    "excerpt": "",
+    "date": "2026-12-10"
    }
   ],
   "supply": [
@@ -88,6 +88,14 @@
   ],
   "tax": [
    {
+    "publisher": "뉴스핌",
+    "title": "보유세·양도세 함께 강화하면…세입자 보증금 부담 2.70%↑",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weEJ6dEJCNDQtZFJrN0pCN2w1RXA2MzEyMVZEU2l0WnlWdTBXVUFia21mRHpXV1hrV1BlNVRPSjN6cEZHcl9YV1VZY0ZReDNLNnRrakNyR0M4UG9k?oc=5",
+    "sourceUrl": "https://www.newspim.com",
+    "excerpt": "",
+    "date": "2026-12-11"
+   },
+   {
     "publisher": "한국경제",
     "title": "초고가·비거주 1주택자, 내년 종부세 대폭 늘어난다",
     "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ST2ZwZFRFRFBKd21hbDl1MVpzODJTUDk2dU9HQ0ExaHNTdzdSbV9xdl9sOXpiYW45b21COWF6UFVuc0tHOGczWnNCb3N2dWtEZVMzQmg2cjg2Zw?oc=5",
@@ -104,20 +112,12 @@
     "date": "2026-12-03"
    },
    {
-    "publisher": "뉴스핌",
-    "title": "보유세·양도세 함께 강화하면…세입자 보증금 부담 2.70%↑",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weEJ6dEJCNDQtZFJrN0pCN2w1RXA2MzEyMVZEU2l0WnlWdTBXVUFia21mRHpXV1hrV1BlNVRPSjN6cEZHcl9YV1VZY0ZReDNLNnRrakNyR0M4UG9k?oc=5",
-    "sourceUrl": "https://www.newspim.com",
+    "publisher": "뉴시스",
+    "title": "비거주 위주 과세 유지…다주택자 매물 출회 빨라지나",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vM19IaFFOSGpDeENCT2IxTnkwUXlkc2VKLUtIVnl3X2lBZVptTXFZczJ1Y2xmeU5CWGQyX1hIdUNNZTZBN005b0tWVXVzVUVPakFsck54RWdONDdxSE5FMNIBeEFVX3lxTE5ZVmozaUtFYlhvUnM1RGwzLVhncnppLTRvQmllU2dYN1RCRDhXZEM4UVZKSmZnbUVRR08tbnhPaHNsdHpqVm1TMk1mQm9Tc0l6Y284MjRIakxrRVV5Q1hVdmJ1WVZYbERJMFg2TkVvMnBHN3JfOHZTVQ?oc=5",
+    "sourceUrl": "https://www.newsis.com",
     "excerpt": "",
-    "date": "2026-12-11"
-   },
-   {
-    "publisher": "리더스팩트",
-    "title": "[2027 세제｜부동산] 종부세·양도세 실거주 중심으로…세 부담 강화 수위는 낮춰",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFQ09zZzE3UTVqWmthaGhZajJJRVRsQzRmNDhVeHRscTlwN1F5RlcwUWxlUU1Zck42YmRKWHQ5UEFLOTcyZi1aMjBPWUJyUmROLU0yTGpQeFJFaVF0Z1VzSU5BaXV1Q0M4OFozdGh6NA?oc=5",
-    "sourceUrl": "http://www.leadersfact.co.kr",
-    "excerpt": "",
-    "date": "2026-12-03"
+    "date": "2026-12-01"
    },
    {
     "publisher": "KB Think",
@@ -146,12 +146,12 @@
     "date": "2026-12-22"
    },
    {
-    "publisher": "머니투데이",
-    "title": "집값 잡혔다는데 빌라마저 뛴다…거래절벽이 만든 통계의 착시",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Tb2k4SmQtOWJBcFk2ZXRHQUllY213MjFyaHZ6V2JqcjVLZDNfLWxncVpLRUtZNXNQdEdGUkJWbjRMTXp0dDFFRTZQb3NPemZfbVBtdFBqRGRlV2NzdFBnU29aRWlkWXlDdXfSAW9BVV95cUxOaEkzZk51UHVDNndFSV82MDR0NWZuV2ZhcWcxOGJkXzczQ0NqMUFsczF0eGJwRTJVeUhiM2FoTE1fTEdhVmMxWW9ZcWl1VVRpeDJMUndpb1JRMWlIZlRfR2ZIY2VjMXd0bWFGanRuUDQ?oc=5",
-    "sourceUrl": "https://www.mt.co.kr",
+    "publisher": "뉴스후플러스",
+    "title": "강남 레미안원베일리 14억5000만원 '뚝'…서울 아파트값 91주째 상승",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fQmFVM1BTNzV1V3RxQzhOTUc2QTJjR3BJVXo3X0hNZWhveWJaWTJjSlh6TVlqRVgyZGo4MkhqTTBJVmt1MWEwUHcySmhQRTBwNVRkTXR6bVNpWEotV2FNckN3TnBkRVFDeU55SFlR?oc=5",
+    "sourceUrl": "https://www.newswhoplus.com",
     "excerpt": "",
-    "date": "2026-11-26"
+    "date": "2026-11-09"
    },
    {
     "publisher": "매일경제",
@@ -162,23 +162,15 @@
     "date": "2026-12-08"
    },
    {
-    "publisher": "뉴스후플러스",
-    "title": "강남 레미안원베일리 14억5000만원 '뚝'…서울 아파트값 91주째 상승",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9fQmFVM1BTNzV1V3RxQzhOTUc2QTJjR3BJVXo3X0hNZWhveWJaWTJjSlh6TVlqRVgyZGo4MkhqTTBJVmt1MWEwUHcySmhQRTBwNVRkTXR6bVNpWEotV2FNckN3TnBkRVFDeU55SFlR?oc=5",
-    "sourceUrl": "https://www.newswhoplus.com",
+    "publisher": "머니투데이",
+    "title": "집값 잡혔다는데 빌라마저 뛴다…거래절벽이 만든 통계의 착시",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5Tb2k4SmQtOWJBcFk2ZXRHQUllY213MjFyaHZ6V2JqcjVLZDNfLWxncVpLRUtZNXNQdEdGUkJWbjRMTXp0dDFFRTZQb3NPemZfbVBtdFBqRGRlV2NzdFBnU29aRWlkWXlDdXfSAW9BVV95cUxOaEkzZk51UHVDNndFSV82MDR0NWZuV2ZhcWcxOGJkXzczQ0NqMUFsczF0eGJwRTJVeUhiM2FoTE1fTEdhVmMxWW9ZcWl1VVRpeDJMUndpb1JRMWlIZlRfR2ZIY2VjMXd0bWFGanRuUDQ?oc=5",
+    "sourceUrl": "https://www.mt.co.kr",
     "excerpt": "",
-    "date": "2026-11-09"
+    "date": "2026-11-26"
    }
   ],
   "lease": [
-   {
-    "publisher": "이투데이",
-    "title": "전세금은 HUG가 지킨다⋯‘전월세 안심신탁’ 첫 계약 체결",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nYWhyaHN5bEc3cFNva1dwS2dUR01IRFJjTnpJSXo2TF9lYXJSZjNvQWhyOW5wTXJUcGU3bUFpVU9SRkgxZDRLTUYxcWJlRXdzTWJMZw?oc=5",
-    "sourceUrl": "https://www.etoday.co.kr",
-    "excerpt": "",
-    "date": "2026-12-17"
-   },
    {
     "publisher": "이로운넷",
     "title": "전세 씨 마르자 월세로 내몰리는 경기도 세입자들",
@@ -196,12 +188,12 @@
     "date": "2026-11-15"
    },
    {
-    "publisher": "산경일보",
-    "title": "매매보다 더 앞지른 수도권 전월세, 규제 넘어 정교한 임대차 대책 서둘러야",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVDNPLTJFV2JtdWhJWlA5enFwcGl0bXQxeTNFTWRTUXlweWNpN1k4UGY0bnoxOGxxZlVpTTZCMXhfMHlyVVU2MGhlUFRhSXZpXzNUS1RlRkNLUkd6M2pXU2RMQ3dJQnRZVEhyNFNZQTg?oc=5",
-    "sourceUrl": "https://www.sankyungilbo.com",
+    "publisher": "이투데이",
+    "title": "전세금은 HUG가 지킨다⋯‘전월세 안심신탁’ 첫 계약 체결",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nYWhyaHN5bEc3cFNva1dwS2dUR01IRFJjTnpJSXo2TF9lYXJSZjNvQWhyOW5wTXJUcGU3bUFpVU9SRkgxZDRLTUYxcWJlRXdzTWJMZw?oc=5",
+    "sourceUrl": "https://www.etoday.co.kr",
     "excerpt": "",
-    "date": "2026-12-21"
+    "date": "2026-12-17"
    },
    {
     "publisher": "에너지경제신문",
@@ -210,6 +202,14 @@
     "sourceUrl": "https://m.ekn.kr",
     "excerpt": "",
     "date": "2026-12-01"
+   },
+   {
+    "publisher": "매일일보",
+    "title": "[기획] 입주 절벽·대출 규제·정비사업 이주…전세 대란 키울 변수로 부상",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RRzNnbllHelVSVHZZdThvNGtyMm9PcWhtUXlLaVUzQjQ1ZXViSm1zQjQ3b2hyYTh0TlBSSXF0ZjQ2ZW01ek53bjhoTFdKOTFlNlJwQVhpNzZmc1E2MlBKekM1REk?oc=5",
+    "sourceUrl": "https://www.m-i.kr",
+    "excerpt": "",
+    "date": "2026-12-14"
    }
   ],
   "redev": [
@@ -238,20 +238,20 @@
     "date": "2026-12-17"
    },
    {
+    "publisher": "매일일보",
+    "title": "[박성동 칼럼] 재건축부담금의 제도적 한계, 개발이익에 대한 차별적 이중부담인가",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1fYXlXY0tNNnRBc29XYXJVaUlQMkd0V0dxZVdVbWpQMC1rV0RBc2VrX2pscHFsUGJMN0ktMnlBMEQta3ZDaEc3Tms1c2x0emI1bTVMVVBPSXR3ekNBRV9nTFgwbmc?oc=5",
+    "sourceUrl": "https://www.m-i.kr",
+    "excerpt": "",
+    "date": "2026-12-17"
+   },
+   {
     "publisher": "https://www.thedailyeconomy.kr/",
     "title": "일산 재건축, 낮은 집값에 공사비·공급 경쟁까지…사업성 확보 ‘삼중고’",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UMU9sNWhOTzZ3eEN4RFJrT3l0VldiaEZwemU3Z2puUWlITE9mRmlVei12NVRPMnp2SDRjemlmaTZTa19PZFdMOVg1S0F2S2VReVJ5OTEzQ3NWTGNvWXpHSy0zVEpVbkdrWWUydTdhbXE?oc=5",
     "sourceUrl": "https://www.thedailyeconomy.kr",
     "excerpt": "",
     "date": "2026-11-20"
-   },
-   {
-    "publisher": "비즈니스플러스",
-    "title": "[요즘 부동산+/㉟]재건축 끝에 수억원 고지서…'환수냐 공급 위축이냐' 시장의 셈법 달라진다",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbE44em5TZTQxV1BPbVk5a3BtNHdZM2t3M1E5blNWQUUzZkdwcEh2TWYxeE8waWFpWkFKYV8tNk84SU1aWXV0U1o3QUdBMUotdTVUMlRwdGtwZW5UNENLZS13bE14eTRaNWhGcloxaw?oc=5",
-    "sourceUrl": "https://www.businessplus.kr",
-    "excerpt": "",
-    "date": "2026-11-25"
    }
   ],
   "loan": [
@@ -432,12 +432,12 @@
     "date": "2026-11-18"
    },
    {
-    "publisher": "파이낸셜뉴스",
-    "title": "8년 기다렸는데 분양가 40%↑…3기 신도시 청약, 지금도 기회일까 [집 나와라 뚝딱!]",
-    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81SE56Z3QzMDhmRGZET0x5WEdYeHFZWnJCZzIyWThWeUJ6UTdXcjZyMjVUQVJReFlRQ2FHSkFoWHo1MUo3VTduN2N1QnBQUWdEanEzOVp4ZGI5UQ?oc=5",
-    "sourceUrl": "https://www.fnnews.com",
+    "publisher": "남양주뉴스",
+    "title": "‘LH 공공주택’ 신규 건설… ‘왕숙 중심부’ A-19BL도 채비",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5FRU9rVmE3U0xPY3BTdDZ5Wmp2V3Z4TThuX0x0X2xmX0lwMXdrb21kVkFnMHhocW01NVF0R0V0Mi1Bdw?oc=5",
+    "sourceUrl": "http://www.nyjnews.net",
     "excerpt": "",
-    "date": "2026-11-14"
+    "date": "2026-12-22"
    },
    {
     "publisher": "아시아투데이",
