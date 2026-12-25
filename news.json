@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T22:53:20.416Z",
+ "generatedAt": "2026-12-25T05:58:20.748Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -112,20 +112,20 @@
     "date": "2026-12-11"
    },
    {
-    "publisher": "대구일보",
-    "title": "[뉴스초점] 부동산 취득세 인하론 부상…대구지역 거래 활성화와 지방세수 딜레마",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUGZESDFodjQxMm9CNXp6VE0zQXlvYl9qYUw4U2owaHhtMmFYTW5PcDBDWndhWV94MnZOSDR6MTF3UktXMTh4YWphNVZNVkVZRWwzX0RYN1dCckNoNTlURnFWX2F4UDlJ?oc=5",
-    "sourceUrl": "https://www.idaegu.com",
-    "excerpt": "",
-    "date": "2026-12-22"
-   },
-   {
     "publisher": "조선일보",
     "title": "[뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5Ta1B2WWJPNXRXLUxOLTVSMERKMzdnemh3REZHbGVrNGM5bEZUblNVYTQ4X0xqU2dsbzlPUV90eE5mLUpwSHJTcGc3TVVfbDZKOXlVS3hiemdDV25WZHFFVi02SXdnT2ZDVVJRUXR1QWozRThsVk9wckEtVDU5dVFkc0pDRXNPaDZDQmxB?oc=5",
     "sourceUrl": "https://www.chosun.com",
     "excerpt": "",
     "date": "2026-12-03"
+   },
+   {
+    "publisher": "리얼캐스트",
+    "title": "종부세 14억원·다주택자 양도세 완화… 2027년 달라지는 부동산 제도",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SRTc4cUZPOGVESmZVdGd0Zl93V2lXQllGN1FxRy1NaEpRN2hYa0VmR25YaGF5cVlvTEJmcTFmMWxzSlVOQ0RYSEtGbHVjZDhlaDhIZi1QRmE1UlJELUxpeEtlb29IdVRT0gFsQVVfeXFMTUMzTFRuZWRMV3dxYWJoLTlLNVpMc2IyMVVFRUdldExQU2dRaDNFaE9GRU1aLXluckNQeVdLQlhNWGtPaWdPbjJaSElfNENZQzgzRk1PbXMxMi1UaVZlbG5NZ000NjVyWnJ2Vzd3?oc=5",
+    "sourceUrl": "https://www.rcast.co.kr",
+    "excerpt": "",
+    "date": "2026-12-22"
    }
   ],
   "stat": [
@@ -180,14 +180,6 @@
     "date": "2026-12-15"
    },
    {
-    "publisher": "뉴시스",
-    "title": "전세 매물 씨 마르자 재계약 급증…세입자들 '울며 눌러앉기'[전월세 쇼크③]",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcE5iZXFWcFIza0NwOFB0bGF0OWdQT29LejlXUERCMC1FSTVlTUkwNEN4Q1N6c2NrdlZoMHhZVTQwbjU4Q3BXb2JhNTlPejZtVE1zRnlPUmV6cVNXdDRtatIBeEFVX3lxTE92NVRRT0J5a1pxQTJaYk5TRHlmbVpnVl9ZazdERjFBNzZmcUVYTExLR2pfZ0VsMU1LTUFNNmVmbzdjNFBmMldSNGpHWVRWWVVEV2hpaXVmcDRsSS10MnNPazBMTW9KaTZkNFBwVXNNN1lFVnhubThSbQ?oc=5",
-    "sourceUrl": "https://www.newsis.com",
-    "excerpt": "",
-    "date": "2026-11-15"
-   },
-   {
     "publisher": "산경일보",
     "title": "매매보다 더 앞지른 수도권 전월세, 규제 넘어 정교한 임대차 대책 서둘러야",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVDNPLTJFV2JtdWhJWlA5enFwcGl0bXQxeTNFTWRTUXlweWNpN1k4UGY0bnoxOGxxZlVpTTZCMXhfMHlyVVU2MGhlUFRhSXZpXzNUS1RlRkNLUkd6M2pXU2RMQ3dJQnRZVEhyNFNZQTg?oc=5",
@@ -202,6 +194,14 @@
     "sourceUrl": "https://m.ekn.kr",
     "excerpt": "",
     "date": "2026-12-01"
+   },
+   {
+    "publisher": "뉴시스",
+    "title": "전세 매물 씨 마르자 재계약 급증…세입자들 '울며 눌러앉기'[전월세 쇼크③]",
+    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcE5iZXFWcFIza0NwOFB0bGF0OWdQT29LejlXUERCMC1FSTVlTUkwNEN4Q1N6c2NrdlZoMHhZVTQwbjU4Q3BXb2JhNTlPejZtVE1zRnlPUmV6cVNXdDRtatIBeEFVX3lxTE92NVRRT0J5a1pxQTJaYk5TRHlmbVpnVl9ZazdERjFBNzZmcUVYTExLR2pfZ0VsMU1LTUFNNmVmbzdjNFBmMldSNGpHWVRWWVVEV2hpaXVmcDRsSS10MnNPazBMTW9KaTZkNFBwVXNNN1lFVnhubThSbQ?oc=5",
+    "sourceUrl": "https://www.newsis.com",
+    "excerpt": "",
+    "date": "2026-11-15"
    },
    {
     "publisher": "매일신문",
@@ -372,12 +372,12 @@
     "date": "2026-12-15"
    },
    {
-    "publisher": "머니투데이",
-    "title": "66분 걸리던 화성~송파 \"36분이면 간다\"...집값 벌써 들썩",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43bGZGSG9DSURhU0syRXZyV0pwX2ZEc09kMUQ2MHBZQ2E3NnBfS1dpbjUzR0lMcFkxdEVfQ1VnTzRhSVQ5VXZSSGhLeUJXbkdSZW1STnRCMy1ONWdXTXhHa1NBMkphaGQ5VHfSAW9BVV95cUxORFBZam4zYTVtT1RLMmE5enBONnF1VDdUR05OYjRiVkc3eVJZS0ExYnVEQklGcmpVcWFFZjNGR1ZHZkNlU3dPOEI1OV8zdEJlZnhrb0NqaTlwWm4zUU9NTnU2QzZWbU1haDF1SDNSYWc?oc=5",
-    "sourceUrl": "https://www.mt.co.kr",
+    "publisher": "한국경제",
+    "title": "서울 빌라촌 없애고 아파트로…GTX 호재까지 터졌다 '들썩'",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBfaUlpRFBENjZTMkJJVnptLWRHblR4ZTVxOVJVUGV2S3Fnb2VQdGhvaE1kRkRtcVgxYnhmZ3ZDWkVuS2dGWE1yMllBQk10MlBZemFBRHhENjZVdw?oc=5",
+    "sourceUrl": "https://www.hankyung.com",
     "excerpt": "",
-    "date": "2026-12-07"
+    "date": "2026-11-17"
    }
   ],
   "gap": [
