@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T13:44:44.628Z",
+ "generatedAt": "2026-12-25T22:53:27.299Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -20,14 +20,6 @@
     "date": "2026-11-30"
    },
    {
-    "publisher": "조세일보",
-    "title": "한은, 기준금리 인상…물가 둔화에도 근원 압력·금융불균형 경계",
-    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uRFBWb2M1cFFEMllrY0p3bDViSUZKak5fVDRJRDB3UHBpVnpmMkpGTXYyV2QwWGNPRFFMeDBWNmdQQU1vVkdNUV9Pc1JlMTFabVhETUtPTmg5bXgya2FF?oc=5",
-    "sourceUrl": "https://m.joseilbo.com",
-    "excerpt": "",
-    "date": "2026-11-26"
-   },
-   {
     "publisher": "조세금융신문",
     "title": "[이슈체크] 서울 아파트 거래 반토막…금리 인상에 집값 상승세 꺾일까",
     "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE10MVEycVE5TlVjSTl5cmRmcnB6Snh2b1JlT2NCdGoxeUdjR3FCdm03aFpWdEFuTUNSNlNIUWJiZEpMeHI4M0JWVEZINEpHQldfQUM2ekI2VFVkeTRpWl8yZm5sTQ?oc=5",
@@ -36,12 +28,20 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "매일일보",
-    "title": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
-    "sourceUrl": "https://www.m-i.kr",
+    "publisher": "네이버페이 머니스토리",
+    "title": "2027년 집값, 오를까 내릴까? 시장을 가를 변수 5가지",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVQ0ZkdkQ1A1Y3ZobkdnZWttMmZJTmNhSm4zU2VrX3Job3FYaHhfWWgxSnlOb3B4S3lWeWNlalAtOHhwdEYwWW9GMWdFYnFWNURndFFrZ0JnV0E?oc=5",
+    "sourceUrl": "https://story.pay.naver.com",
     "excerpt": "",
-    "date": "2026-12-10"
+    "date": "2026-12-21"
+   },
+   {
+    "publisher": "조세일보",
+    "title": "한은, 기준금리 인상…물가 둔화에도 근원 압력·금융불균형 경계",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uRFBWb2M1cFFEMllrY0p3bDViSUZKak5fVDRJRDB3UHBpVnpmMkpGTXYyV2QwWGNPRFFMeDBWNmdQQU1vVkdNUV9Pc1JlMTFabVhETUtPTmg5bXgya2FF?oc=5",
+    "sourceUrl": "https://m.joseilbo.com",
+    "excerpt": "",
+    "date": "2026-11-26"
    }
   ],
   "supply": [
@@ -106,20 +106,20 @@
     "date": "2026-11-30"
    },
    {
-    "publisher": "뉴스핌",
-    "title": "보유세·양도세 함께 강화하면…세입자 보증금 부담 2.70%↑",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weEJ6dEJCNDQtZFJrN0pCN2w1RXA2MzEyMVZEU2l0WnlWdTBXVUFia21mRHpXV1hrV1BlNVRPSjN6cEZHcl9YV1VZY0ZReDNLNnRrakNyR0M4UG9k?oc=5",
-    "sourceUrl": "https://www.newspim.com",
-    "excerpt": "",
-    "date": "2026-12-11"
-   },
-   {
     "publisher": "조선일보",
     "title": "[뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5Ta1B2WWJPNXRXLUxOLTVSMERKMzdnemh3REZHbGVrNGM5bEZUblNVYTQ4X0xqU2dsbzlPUV90eE5mLUpwSHJTcGc3TVVfbDZKOXlVS3hiemdDV25WZHFFVi02SXdnT2ZDVVJRUXR1QWozRThsVk9wckEtVDU5dVFkc0pDRXNPaDZDQmxB?oc=5",
     "sourceUrl": "https://www.chosun.com",
     "excerpt": "",
     "date": "2026-12-03"
+   },
+   {
+    "publisher": "리얼캐스트",
+    "title": "종부세 14억원·다주택자 양도세 완화… 2027년 달라지는 부동산 제도",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SRTc4cUZPOGVESmZVdGd0Zl93V2lXQllGN1FxRy1NaEpRN2hYa0VmR25YaGF5cVlvTEJmcTFmMWxzSlVOQ0RYSEtGbHVjZDhlaDhIZi1QRmE1UlJELUxpeEtlb29IdVRT0gFsQVVfeXFMTUMzTFRuZWRMV3dxYWJoLTlLNVpMc2IyMVVFRUdldExQU2dRaDNFaE9GRU1aLXluckNQeVdLQlhNWGtPaWdPbjJaSElfNENZQzgzRk1PbXMxMi1UaVZlbG5NZ000NjVyWnJ2Vzd3?oc=5",
+    "sourceUrl": "https://www.rcast.co.kr",
+    "excerpt": "",
+    "date": "2026-12-22"
    },
    {
     "publisher": "리더스팩트",
@@ -130,10 +130,10 @@
     "date": "2026-12-03"
    },
    {
-    "publisher": "리얼캐스트",
-    "title": "종부세 14억원·다주택자 양도세 완화… 2027년 달라지는 부동산 제도",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SRTc4cUZPOGVESmZVdGd0Zl93V2lXQllGN1FxRy1NaEpRN2hYa0VmR25YaGF5cVlvTEJmcTFmMWxzSlVOQ0RYSEtGbHVjZDhlaDhIZi1QRmE1UlJELUxpeEtlb29IdVRT0gFsQVVfeXFMTUMzTFRuZWRMV3dxYWJoLTlLNVpMc2IyMVVFRUdldExQU2dRaDNFaE9GRU1aLXluckNQeVdLQlhNWGtPaWdPbjJaSElfNENZQzgzRk1PbXMxMi1UaVZlbG5NZ000NjVyWnJ2Vzd3?oc=5",
-    "sourceUrl": "https://www.rcast.co.kr",
+    "publisher": "대구일보",
+    "title": "[뉴스초점] 부동산 취득세 인하론 부상…대구지역 거래 활성화와 지방세수 딜레마",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5lUGZESDFodjQxMm9CNXp6VE0zQXlvYl9qYUw4U2owaHhtMmFYTW5PcDBDWndhWV94MnZOSDR6MTF3UktXMTh4YWphNVZNVkVZRWwzX0RYN1dCckNoNTlURnFWX2F4UDlJ?oc=5",
+    "sourceUrl": "https://www.idaegu.com",
     "excerpt": "",
     "date": "2026-12-22"
    }
@@ -232,14 +232,6 @@
     "date": "2026-11-29"
    },
    {
-    "publisher": "시사저널e",
-    "title": "“용적률 400%도 역부족”···서울 전통시장 정비 난항",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSHh0b1FNT19UUEtYRTJ2QUJWd0Y3bUlpZ3M3SXJDOV95NEVIbWpYcm1XVkpDYUU2NnduOUhtWk1nTE4wbG9zN3NfYzkxM3ZXelpaTzVieWdkN2tEdElucWVVZUZPR09yNDgtc3ZoZk5HUdIBdkFVX3lxTFBONGZiaFdMX1hpb05RRF81Y2xSaXFOQUFJTjBIV1UxUU41UmZvbEFBUkE2d2gyYU9QSUZ1V29rcE44dEdDRmtwZndfMVB1TWVlTTRFRzUtd3FfUG5YTktmLTRnS3BYZjNSUWh5MmhmTkZyZ0JaZ2c?oc=5",
-    "sourceUrl": "https://www.sisajournal-e.com",
-    "excerpt": "",
-    "date": "2026-12-17"
-   },
-   {
     "publisher": "https://www.thedailyeconomy.kr/",
     "title": "일산 재건축, 낮은 집값에 공사비·공급 경쟁까지…사업성 확보 ‘삼중고’",
     "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UMU9sNWhOTzZ3eEN4RFJrT3l0VldiaEZwemU3Z2puUWlITE9mRmlVei12NVRPMnp2SDRjemlmaTZTa19PZFdMOVg1S0F2S2VReVJ5OTEzQ3NWTGNvWXpHSy0zVEpVbkdrWWUydTdhbXE?oc=5",
@@ -262,6 +254,14 @@
     "sourceUrl": "https://www.businessplus.kr",
     "excerpt": "",
     "date": "2026-11-25"
+   },
+   {
+    "publisher": "더퍼블릭",
+    "title": "“투기 억제” 국토부 vs “착공·입주 속도전” 서울시…정비사업 규제 완화 놓고 장외 충돌",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aQ216Qk8tdHFZOC04LXJVc2dWcG81enJNSk12YVVTSEJhbXdhazZCRmM1SWJBTUFkX05IOTlmNmthMmVaZzBxdUp6MWZLak1IeEl1MUxFNl80Ymt3U3NYZV9hSm5YSTdCLTdV0gFvQVVfeXFMUHZmVm42ODNaRUNBYVZtQWFVWW5hdXNYVkJsb1BLOUJBWjBPWDg2dFFKQU5lTnhod1J1WUpPVnZKaGZfaHdHRUh2Q0F0NHpHSVlXU2U1dHNRSHJ6U1BzN3NuSVZWUmVzR2hrMmV2eUJr?oc=5",
+    "sourceUrl": "https://www.thepublic.kr",
+    "excerpt": "",
+    "date": "2026-11-26"
    }
   ],
   "loan": [
@@ -358,20 +358,20 @@
     "date": "2026-12-19"
    },
    {
-    "publisher": "이데일리",
-    "title": "GTX '파주 운정-서울역 20분'인데 이럴 수가…뜻밖의 결과",
-    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEkwa25vMzNmeWx4d3dOWTFuWk1sZVNWeHd3Zm1YR3NvMzJNaHFCNjR5M1ZidW81VEVjSlA3WGRGSmM5RW9obGh2c2RSY08xUlFuNlk3cDB1U2x0blNYLTFfak5VUUxodVBBemhzMV92NV9yaERuV21BcDZEOFZZbA?oc=5",
-    "sourceUrl": "https://www.edaily.co.kr",
-    "excerpt": "",
-    "date": "2026-12-04"
-   },
-   {
     "publisher": "영종뉴스",
     "title": "[심층분석] GTX-D·E 국가철도망 계획안 반영…영종의 미래는 어떻게 달라지나",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tOTNzeXBCOG1xSVU2WV9OMmhibUxHcDMxbmF0dUdSOXZpT2o1VzBoUnRmSzUzTF96ZkRueVMtbTZvdzRHdExscHBVNUxZQWl3X1pWS0JKc1NaMmgxUEhrQXJpdWoyYmFPZmh3WTNR?oc=5",
     "sourceUrl": "https://www.yeongjong.co.kr",
     "excerpt": "",
     "date": "2026-12-02"
+   },
+   {
+    "publisher": "이데일리",
+    "title": "GTX '파주 운정-서울역 20분'인데 이럴 수가…뜻밖의 결과",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSEkwa25vMzNmeWx4d3dOWTFuWk1sZVNWeHd3Zm1YR3NvMzJNaHFCNjR5M1ZidW81VEVjSlA3WGRGSmM5RW9obGh2c2RSY08xUlFuNlk3cDB1U2x0blNYLTFfak5VUUxodVBBemhzMV92NV9yaERuV21BcDZEOFZZbA?oc=5",
+    "sourceUrl": "https://www.edaily.co.kr",
+    "excerpt": "",
+    "date": "2026-12-04"
    },
    {
     "publisher": "땅집고",
@@ -382,12 +382,12 @@
     "date": "2026-12-15"
    },
    {
-    "publisher": "머니투데이",
-    "title": "66분 걸리던 화성~송파 \"36분이면 간다\"...집값 벌써 들썩",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43bGZGSG9DSURhU0syRXZyV0pwX2ZEc09kMUQ2MHBZQ2E3NnBfS1dpbjUzR0lMcFkxdEVfQ1VnTzRhSVQ5VXZSSGhLeUJXbkdSZW1STnRCMy1ONWdXTXhHa1NBMkphaGQ5VHfSAW9BVV95cUxORFBZam4zYTVtT1RLMmE5enBONnF1VDdUR05OYjRiVkc3eVJZS0ExYnVEQklGcmpVcWFFZjNGR1ZHZkNlU3dPOEI1OV8zdEJlZnhrb0NqaTlwWm4zUU9NTnU2QzZWbU1haDF1SDNSYWc?oc=5",
-    "sourceUrl": "https://www.mt.co.kr",
+    "publisher": "패트론타임스",
+    "title": "실착공 돌입, 본궤도 오른…GTX-C노선 개발 수혜 경기 남부권, 수혜 단지 노려볼까",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PN2cteEc3YUMxczRWcGt5dHd4cjhuNG01WWhOUVBubWNzZldjOVhYM1NFNW5LQWh4YzI4YnJiTmZGMkd5UmtuYWtrVnJvMkJORUxJ?oc=5",
+    "sourceUrl": "https://www.patrontimes.co.kr",
     "excerpt": "",
-    "date": "2026-12-07"
+    "date": "2026-11-20"
    }
   ],
   "gap": [
