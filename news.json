@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T13:00:16.046Z",
+ "generatedAt": "2026-12-26T21:48:27.181Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -164,20 +164,20 @@
     "date": "2026-12-08"
    },
    {
-    "publisher": "딜라이브뉴스",
-    "title": "서울 아파트값 상승 지속…강남권은 하락",
-    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GY25kTHJLdFA2TmFhS2lWYkRlaDZUSlJKbndMR0tEODkzcnY2cFN4NHI3ZXM4eHpmTGFkZmpCM0dBT3BDNkZpdTJ6dFNkOVIzdFY1dFBqWVk3UlV1amJOcm13WG1MUQ?oc=5",
-    "sourceUrl": "https://news.dlive.kr",
-    "excerpt": "",
-    "date": "2026-11-19"
-   },
-   {
     "publisher": "국토매일",
     "title": "10월 서울 아파트 매매 실거래가 1.09% 상승…11월 거래량은 26.7% 급감",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uUHVyVFVMUnBQOW10VE9FRE5mS0EtOElZR3R2WmV6TzdvREZSM3J0bG02YlhKZXgxb2tPN1k4M2diTWgy?oc=5",
     "sourceUrl": "http://www.pmnews.co.kr",
     "excerpt": "",
     "date": "2026-12-22"
+   },
+   {
+    "publisher": "동대문 이슈",
+    "title": "동대문구 아파트값 상승…동별 격차 뚜렷",
+    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LX2pFUXRmTTktZ3kyQmZvU2xVQjhiTndXRVZvQXdtRFo3bFNyX0xUYkFUZnlsNF9tZl8zT2EtWFBOMExrTEdhTEQ1a0VwZjZnY3B6bWRsZ2plTGww?oc=5",
+    "sourceUrl": "https://www.ddmissue.com",
+    "excerpt": "",
+    "date": "2026-11-19"
    }
   ],
   "lease": [
