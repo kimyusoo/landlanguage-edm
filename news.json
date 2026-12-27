@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T13:14:49.981Z",
+ "generatedAt": "2026-12-27T22:15:14.570Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -28,20 +28,20 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "네이버페이 머니스토리",
-    "title": "2027년 집값, 오를까 내릴까? 시장을 가를 변수 5가지",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVQ0ZkdkQ1A1Y3ZobkdnZWttMmZJTmNhSm4zU2VrX3Job3FYaHhfWWgxSnlOb3B4S3lWeWNlalAtOHhwdEYwWW9GMWdFYnFWNURndFFrZ0JnV0E?oc=5",
-    "sourceUrl": "https://story.pay.naver.com",
-    "excerpt": "",
-    "date": "2026-12-21"
-   },
-   {
     "publisher": "조세일보",
     "title": "한은, 기준금리 인상…물가 둔화에도 근원 압력·금융불균형 경계",
     "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1uRFBWb2M1cFFEMllrY0p3bDViSUZKak5fVDRJRDB3UHBpVnpmMkpGTXYyV2QwWGNPRFFMeDBWNmdQQU1vVkdNUV9Pc1JlMTFabVhETUtPTmg5bXgya2FF?oc=5",
     "sourceUrl": "https://m.joseilbo.com",
     "excerpt": "",
     "date": "2026-11-26"
+   },
+   {
+    "publisher": "네이버페이 머니스토리",
+    "title": "2027년 집값, 오를까 내릴까? 시장을 가를 변수 5가지",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVQ0ZkdkQ1A1Y3ZobkdnZWttMmZJTmNhSm4zU2VrX3Job3FYaHhfWWgxSnlOb3B4S3lWeWNlalAtOHhwdEYwWW9GMWdFYnFWNURndFFrZ0JnV0E?oc=5",
+    "sourceUrl": "https://story.pay.naver.com",
+    "excerpt": "",
+    "date": "2026-12-21"
    }
   ],
   "supply": [
@@ -54,20 +54,20 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "조선일보",
-    "title": "공공기관 떠난 수도권 땅에는 주택 공급... \"내년 2분기 계획 마련\"",
-    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM29RLThyYkpRT1h3WC1MYmtxaGNjMFNRQ2RQTUZSdkN2OTQzaFlKZWlMYXBfQTQ1RFFMMlo4enRqS25kWGVhZlNvMjhrWmhwVFE4cUxjMGVadmI5RUJwUDA1ZDYxQXkzSlVfSTVPNVR3V09iQklkLUdOUk1BeEgyY0JLdkZDTFl5?oc=5",
-    "sourceUrl": "https://www.chosun.com",
-    "excerpt": "",
-    "date": "2026-12-23"
-   },
-   {
     "publisher": "연합뉴스",
     "title": "국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nenFUd3JKdlRZVXh3cE5wa2FTQTRrQVpyY0FacE9QVEtmZmFESHM3LTB6WkJ4YzlFczNySDV4ZUJiWVFqRTBvMGsxZFp2a051UXd3LURGZ1RMREHSAWBBVV95cUxNT0FDTE1MeUJvN1Vxb2tySTQzYWlJcWZDOGR2aHNhSlFXc2JBVmNxX1p5UHpFU3FLckN0MUZGVDRMRW9EZ1FJc1FZQVZmUDZXZy1xMGM1SUQzNGxReDRGVlk?oc=5",
     "sourceUrl": "https://www.yna.co.kr",
     "excerpt": "",
     "date": "2026-12-13"
+   },
+   {
+    "publisher": "조선일보",
+    "title": "공공기관 떠난 수도권 땅에는 주택 공급... \"내년 2분기 계획 마련\"",
+    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM29RLThyYkpRT1h3WC1MYmtxaGNjMFNRQ2RQTUZSdkN2OTQzaFlKZWlMYXBfQTQ1RFFMMlo4enRqS25kWGVhZlNvMjhrWmhwVFE4cUxjMGVadmI5RUJwUDA1ZDYxQXkzSlVfSTVPNVR3V09iQklkLUdOUk1BeEgyY0JLdkZDTFl5?oc=5",
+    "sourceUrl": "https://www.chosun.com",
+    "excerpt": "",
+    "date": "2026-12-23"
    },
    {
     "publisher": "경기일보",
@@ -275,11 +275,11 @@
    },
    {
     "publisher": "조선일보",
-    "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때 연체액은 3배로 늘어",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0NXdjl2Vjd3OGljemczZnhkaFRaTm5LQjUyVXg2cXFMejJib2pCbUpsOVpnbzBER1BOSm42QmloMUpuRnNlQTRaOC14TFB2VFpMVlh2emNhcDNGVUEyMGI4SnZtQlJSdFpVQVkwakU0eElYYmRqQ2V5dFVOZzhPTURycEgwd0pRRWQ4?oc=5",
+    "title": "신용 1등급자도 정책 대출 못 갚아… 연체자 수 3년새 2.5배로 급증",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVF9URjVyaVZqMjhrTXdROEw0blhjVlhUSm5pOUItdGY5eGprWEtGVnYwaDc1VUl4RU45blRTQlZHNDItbmFpRzhMNFZRbDRhZkdkQjQ0RFg2TzU0aVNHRWhIbWJNblJiTl9abTE4dm1NZGRBSmN1MExReWFSLXVvUjdQeVljSXlEbjB3?oc=5",
     "sourceUrl": "https://www.chosun.com",
     "excerpt": "",
-    "date": "2026-12-07"
+    "date": "2026-12-08"
    },
    {
     "publisher": "리얼캐스트",
@@ -291,11 +291,11 @@
    },
    {
     "publisher": "조선일보",
-    "title": "신용 1등급자도 정책 대출 못 갚아… 연체자 수 3년새 2.5배로 급증",
-    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVF9URjVyaVZqMjhrTXdROEw0blhjVlhUSm5pOUItdGY5eGprWEtGVnYwaDc1VUl4RU45blRTQlZHNDItbmFpRzhMNFZRbDRhZkdkQjQ0RFg2TzU0aVNHRWhIbWJNblJiTl9abTE4dm1NZGRBSmN1MExReWFSLXVvUjdQeVljSXlEbjB3?oc=5",
+    "title": "정책 주택담보대출 못 갚는 1등급 차주 3년 새 2.5배로…빌린 돈 9% 늘 때 연체액은 3배로 늘어",
+    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV0NXdjl2Vjd3OGljemczZnhkaFRaTm5LQjUyVXg2cXFMejJib2pCbUpsOVpnbzBER1BOSm42QmloMUpuRnNlQTRaOC14TFB2VFpMVlh2emNhcDNGVUEyMGI4SnZtQlJSdFpVQVkwakU0eElYYmRqQ2V5dFVOZzhPTURycEgwd0pRRWQ4?oc=5",
     "sourceUrl": "https://www.chosun.com",
     "excerpt": "",
-    "date": "2026-12-08"
+    "date": "2026-12-07"
    },
    {
     "publisher": "진해신문",
@@ -358,14 +358,6 @@
     "date": "2026-12-19"
    },
    {
-    "publisher": "매일경제",
-    "title": "“GTX C·동북선 교통호재 기대감”…‘북서울 하늘채 시그니프’ 1월 공급 예정",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBGRU9QdWh1b0lpTFZ6dU1jc0FNaVl4RHJxTms3WlRadTIydV85SnRiWEJVbWk5bjdNa1FOc2FsTkRoX3EwcE9ZbzBaN2ZUV205SDdndHk5R1I?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-12-09"
-   },
-   {
     "publisher": "영종뉴스",
     "title": "[심층분석] GTX-D·E 국가철도망 계획안 반영…영종의 미래는 어떻게 달라지나",
     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5tOTNzeXBCOG1xSVU2WV9OMmhibUxHcDMxbmF0dUdSOXZpT2o1VzBoUnRmSzUzTF96ZkRueVMtbTZvdzRHdExscHBVNUxZQWl3X1pWS0JKc1NaMmgxUEhrQXJpdWoyYmFPZmh3WTNR?oc=5",
@@ -388,6 +380,14 @@
     "sourceUrl": "https://realty.chosun.com",
     "excerpt": "",
     "date": "2026-12-15"
+   },
+   {
+    "publisher": "데일리안",
+    "title": "철도 호재 쏟아지는 부천…시민들의 출퇴근은 언제 달라지나②",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRzE3TG5WdTl6cFdRZEJ1N05xWmpYVjZNVjYtLVZyVVpmMXI2Q2Z3NkNibzdjWGlzZkR5RXR5SWpFMHZTVWdKTTZKNDNmcEwwZ2phZmdnelVCWkRIVVFDTzVHendaaUVxalhibFRUeWV3NFlkZmtEZ1JucVhCaGtxQ096Yi1tUGREVXVJUm9CZ004QnQ5cUt2Z21WbzdVNjFHLWNWa3NCRWtkaDl3YlJ4WTBRV1AwV2FKRjJLU2JwaGJ5V2dLRng4LTZnenBKeWRpcGRucWxDN0hneHYybXl0MF9CY2syV0ZucjJLOXhFRkZUQmpIYkk4aw?oc=5",
+    "sourceUrl": "https://www.dailian.co.kr",
+    "excerpt": "",
+    "date": "2026-12-09"
    }
   ],
   "gap": [
