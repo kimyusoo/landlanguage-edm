@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T21:48:27.181Z",
+ "generatedAt": "2026-12-27T05:43:22.379Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -164,20 +164,20 @@
     "date": "2026-12-08"
    },
    {
+    "publisher": "딜라이브뉴스",
+    "title": "서울 아파트값 상승 지속…강남권은 하락",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GY25kTHJLdFA2TmFhS2lWYkRlaDZUSlJKbndMR0tEODkzcnY2cFN4NHI3ZXM4eHpmTGFkZmpCM0dBT3BDNkZpdTJ6dFNkOVIzdFY1dFBqWVk3UlV1amJOcm13WG1MUQ?oc=5",
+    "sourceUrl": "https://news.dlive.kr",
+    "excerpt": "",
+    "date": "2026-11-19"
+   },
+   {
     "publisher": "국토매일",
     "title": "10월 서울 아파트 매매 실거래가 1.09% 상승…11월 거래량은 26.7% 급감",
     "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1uUHVyVFVMUnBQOW10VE9FRE5mS0EtOElZR3R2WmV6TzdvREZSM3J0bG02YlhKZXgxb2tPN1k4M2diTWgy?oc=5",
     "sourceUrl": "http://www.pmnews.co.kr",
     "excerpt": "",
     "date": "2026-12-22"
-   },
-   {
-    "publisher": "동대문 이슈",
-    "title": "동대문구 아파트값 상승…동별 격차 뚜렷",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LX2pFUXRmTTktZ3kyQmZvU2xVQjhiTndXRVZvQXdtRFo3bFNyX0xUYkFUZnlsNF9tZl8zT2EtWFBOMExrTEdhTEQ1a0VwZjZnY3B6bWRsZ2plTGww?oc=5",
-    "sourceUrl": "https://www.ddmissue.com",
-    "excerpt": "",
-    "date": "2026-11-19"
    }
   ],
   "lease": [
@@ -190,14 +190,6 @@
     "date": "2026-12-15"
    },
    {
-    "publisher": "산경일보",
-    "title": "매매보다 더 앞지른 수도권 전월세, 규제 넘어 정교한 임대차 대책 서둘러야",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVDNPLTJFV2JtdWhJWlA5enFwcGl0bXQxeTNFTWRTUXlweWNpN1k4UGY0bnoxOGxxZlVpTTZCMXhfMHlyVVU2MGhlUFRhSXZpXzNUS1RlRkNLUkd6M2pXU2RMQ3dJQnRZVEhyNFNZQTg?oc=5",
-    "sourceUrl": "https://www.sankyungilbo.com",
-    "excerpt": "",
-    "date": "2026-12-21"
-   },
-   {
     "publisher": "에너지경제신문",
     "title": "오세훈 “내년 전월세난 더 심각”…2031년까지 정비사업 31만호 착공",
     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5hUklWUVhrMkdjX1pidjZxVUtFckRwX2xEejdDZXBuVmI5cWpUXy1uYXlmdG5ZeDZnWDRhanFlQldYbl9RN2lKLU1DdGhnc01Hd1lZOHhKam93ZU0?oc=5",
@@ -206,18 +198,26 @@
     "date": "2026-12-01"
    },
    {
+    "publisher": "산경일보",
+    "title": "매매보다 더 앞지른 수도권 전월세, 규제 넘어 정교한 임대차 대책 서둘러야",
+    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVDNPLTJFV2JtdWhJWlA5enFwcGl0bXQxeTNFTWRTUXlweWNpN1k4UGY0bnoxOGxxZlVpTTZCMXhfMHlyVVU2MGhlUFRhSXZpXzNUS1RlRkNLUkd6M2pXU2RMQ3dJQnRZVEhyNFNZQTg?oc=5",
+    "sourceUrl": "https://www.sankyungilbo.com",
+    "excerpt": "",
+    "date": "2026-12-21"
+   },
+   {
+    "publisher": "한스경제",
+    "title": "[2027부동산예측] ③ 전세의 월세화 가속…임대차 대란 오나",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vR0ExcS1GanNiYkxNa1JrXzB0YmxheEd1UHhvYk0zZ0VNb2dDYWlxQXpXM0tsZ2VyLTMyQ3Jsc0lWSndfVTJBMUh3eTVWN1hGZ2UxNDR1Z190X2tCdWM2Sk5xcXoxTm8wU2hYSdIBb0FVX3lxTE1USl9QZGM2WExyUktaWHp2eC1RYUowT191Zy03M0F3eDdSNGE0SzdiWXQ0Ni02OWpSYWVUTWJ1UXNROGRpN3U2aUl5aG5obUZJWGtsam4wdFEzSTFHc3ZlX3VVNU5YdFN0Z0NxS3VEUQ?oc=5",
+    "sourceUrl": "https://www.hansbiz.co.kr",
+    "excerpt": "",
+    "date": "2026-12-27"
+   },
+   {
     "publisher": "뉴시스",
     "title": "전세 매물 씨 마르자 재계약 급증…세입자들 '울며 눌러앉기'[전월세 쇼크③]",
     "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcE5iZXFWcFIza0NwOFB0bGF0OWdQT29LejlXUERCMC1FSTVlTUkwNEN4Q1N6c2NrdlZoMHhZVTQwbjU4Q3BXb2JhNTlPejZtVE1zRnlPUmV6cVNXdDRtatIBeEFVX3lxTE92NVRRT0J5a1pxQTJaYk5TRHlmbVpnVl9ZazdERjFBNzZmcUVYTExLR2pfZ0VsMU1LTUFNNmVmbzdjNFBmMldSNGpHWVRWWVVEV2hpaXVmcDRsSS10MnNPazBMTW9KaTZkNFBwVXNNN1lFVnhubThSbQ?oc=5",
     "sourceUrl": "https://www.newsis.com",
-    "excerpt": "",
-    "date": "2026-11-15"
-   },
-   {
-    "publisher": "매일신문",
-    "title": "전월세 물가 4년 만에 최대 상승…월세 상승률 13년 만 `최고치`",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tU2xxZ010YXpjZG5VanFNUGhmeTNiWDlfN016cGlMVlJrelUtX3R3WjlnZ0dRakJnam5KRVhHZS1ud3Z1aG5YaEJLTkZsZnlSLVJPRURSWEd0MVZucVduMEx3?oc=5",
-    "sourceUrl": "https://www.imaeil.com",
     "excerpt": "",
     "date": "2026-11-15"
    }
@@ -230,14 +230,6 @@
     "sourceUrl": "https://www.dpnews.co.kr",
     "excerpt": "",
     "date": "2026-11-29"
-   },
-   {
-    "publisher": "시사저널e",
-    "title": "“용적률 400%도 역부족”···서울 전통시장 정비 난항",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSHh0b1FNT19UUEtYRTJ2QUJWd0Y3bUlpZ3M3SXJDOV95NEVIbWpYcm1XVkpDYUU2NnduOUhtWk1nTE4wbG9zN3NfYzkxM3ZXelpaTzVieWdkN2tEdElucWVVZUZPR09yNDgtc3ZoZk5HUdIBdkFVX3lxTFBONGZiaFdMX1hpb05RRF81Y2xSaXFOQUFJTjBIV1UxUU41UmZvbEFBUkE2d2gyYU9QSUZ1V29rcE44dEdDRmtwZndfMVB1TWVlTTRFRzUtd3FfUG5YTktmLTRnS3BYZjNSUWh5MmhmTkZyZ0JaZ2c?oc=5",
-    "sourceUrl": "https://www.sisajournal-e.com",
-    "excerpt": "",
-    "date": "2026-12-17"
    },
    {
     "publisher": "https://www.thedailyeconomy.kr/",
@@ -262,6 +254,14 @@
     "sourceUrl": "https://www.businessplus.kr",
     "excerpt": "",
     "date": "2026-11-25"
+   },
+   {
+    "publisher": "더퍼블릭",
+    "title": "“투기 억제” 국토부 vs “착공·입주 속도전” 서울시…정비사업 규제 완화 놓고 장외 충돌",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5aQ216Qk8tdHFZOC04LXJVc2dWcG81enJNSk12YVVTSEJhbXdhazZCRmM1SWJBTUFkX05IOTlmNmthMmVaZzBxdUp6MWZLak1IeEl1MUxFNl80Ymt3U3NYZV9hSm5YSTdCLTdV0gFvQVVfeXFMUHZmVm42ODNaRUNBYVZtQWFVWW5hdXNYVkJsb1BLOUJBWjBPWDg2dFFKQU5lTnhod1J1WUpPVnZKaGZfaHdHRUh2Q0F0NHpHSVlXU2U1dHNRSHJ6U1BzN3NuSVZWUmVzR2hrMmV2eUJr?oc=5",
+    "sourceUrl": "https://www.thepublic.kr",
+    "excerpt": "",
+    "date": "2026-11-26"
    }
   ],
   "loan": [
@@ -332,20 +332,20 @@
     "date": "2026-11-14"
    },
    {
-    "publisher": "KB Think",
-    "title": "KB주택시장 리뷰 2026년 12월호 - 주택 분양",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBWb1B4aTg0ZXlCSy1Hc0xETGJ5aktFNTdFQzJDMVp2WU5QbWhaV1NXUWpnVXlReWZndW1RenJmQTR5NUt3RGhYUzFiLUp5Nzk0Y285TW0xRFB1RjFkRDVGbHBhN3VNYTd4WE5CUGFvdw?oc=5",
-    "sourceUrl": "https://kbthink.com",
-    "excerpt": "",
-    "date": "2026-12-14"
-   },
-   {
     "publisher": "시사저널e",
     "title": "아파트 청약 열기에도 상가 시장은 ‘냉랭’···통매각 택하는 조합들",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5RZnpQeDlkMlFkeU40TldtOVBHYmhXdEExTjh4UTRHc3JPTmpZeHRjeEw3NWYxX1ZNU3hMSmxhcFlKV2t2b1lOMmROdVJEd0pUYmVDdGVCalRzbVRKQ2lUQlNUX0c4QUFVck11X3lwdzQtUdIBdkFVX3lxTE42R3g5eUltSkF3ZTE1ZU1JTEtfdGdWZ3FwOWxfUGJfZjNHV2RHRk0zLVdUNmJiU2praUhlZkg0ZnJ3VGxFQmkyTC1Da1V0TTVVMExMakd5WGlNUFhFUU1nNFBjc0tUVldOdk5FSi1LWkRkNkxLVWc?oc=5",
     "sourceUrl": "https://www.sisajournal-e.com",
     "excerpt": "",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "KB Think",
+    "title": "KB주택시장 리뷰 2026년 11월호 - 주택 분양",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LdlFFN1dIOG9tVEZ0ZHNfUjFTR2Q2czNiY3YtRHRzZWpKX1FUaVhLVXExeGNsUGJzU055YUtCeTNMTzBiWkdkZkw3eWdWSThweUtWbEN0a2FOd3Rrb0Q0ZE16VFlRbUJ5Q2JPLTJIUQ?oc=5",
+    "sourceUrl": "https://kbthink.com",
+    "excerpt": "",
+    "date": "2026-11-16"
    }
   ],
   "gtx": [
