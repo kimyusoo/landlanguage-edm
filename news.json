@@ -1,16 +1,8 @@
 {
- "generatedAt": "2026-12-27T22:15:14.570Z",
+ "generatedAt": "2026-12-28T06:29:14.120Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
-   {
-    "publisher": "매일경제",
-    "title": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
-    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTVpfRkVhTnRUWjNvX24xaXhSVEZkenEtSHNTRHk3VkdMMlU3N25yQUlreC01d2V4N3hGUWFMRTlzOE51Ri1GR09OalAtYXRJNFFoUw?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-12-01"
-   },
    {
     "publisher": "연합뉴스",
     "title": "중기대출보다 비싼 주담대…금리 역전폭 역대 최대 수준",
@@ -18,6 +10,14 @@
     "sourceUrl": "https://www.yna.co.kr",
     "excerpt": "",
     "date": "2026-11-30"
+   },
+   {
+    "publisher": "매일경제",
+    "title": "[단독] 금리 0.25%P 올리면 집값상승률 0.27%P↓",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9DTVpfRkVhTnRUWjNvX24xaXhSVEZkenEtSHNTRHk3VkdMMlU3N25yQUlreC01d2V4N3hGUWFMRTlzOE51Ri1GR09OalAtYXRJNFFoUw?oc=5",
+    "sourceUrl": "https://www.mk.co.kr",
+    "excerpt": "",
+    "date": "2026-12-01"
    },
    {
     "publisher": "조세금융신문",
@@ -84,16 +84,6 @@
     "sourceUrl": "https://www.seoulfn.com",
     "excerpt": "",
     "date": "2026-11-24"
-   }
-  ],
-  "subs": [
-   {
-    "publisher": "재경일보",
-    "title": "아파트 무순위 청약 신청 방법 총정리…자격부터 서류까지",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBFX0dZRFVmQl9acFNUV0hyZ1RONVVyeUozT0NmQTJWaVR4bHRqWUlocVZoSXByQ3FLNi1MVWdTbUl0ZnY1azBwdTAtOA?oc=5",
-    "sourceUrl": "https://news.jkn.co.kr",
-    "excerpt": "",
-    "date": "2026-12-25"
    }
   ],
   "tax": [
@@ -198,12 +188,12 @@
     "date": "2026-12-01"
    },
    {
-    "publisher": "산경일보",
-    "title": "매매보다 더 앞지른 수도권 전월세, 규제 넘어 정교한 임대차 대책 서둘러야",
-    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sVDNPLTJFV2JtdWhJWlA5enFwcGl0bXQxeTNFTWRTUXlweWNpN1k4UGY0bnoxOGxxZlVpTTZCMXhfMHlyVVU2MGhlUFRhSXZpXzNUS1RlRkNLUkd6M2pXU2RMQ3dJQnRZVEhyNFNZQTg?oc=5",
-    "sourceUrl": "https://www.sankyungilbo.com",
+    "publisher": "한스경제",
+    "title": "[2027부동산예측] ③ 전세의 월세화 가속…임대차 대란 오나",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vR0ExcS1GanNiYkxNa1JrXzB0YmxheEd1UHhvYk0zZ0VNb2dDYWlxQXpXM0tsZ2VyLTMyQ3Jsc0lWSndfVTJBMUh3eTVWN1hGZ2UxNDR1Z190X2tCdWM2Sk5xcXoxTm8wU2hYSdIBb0FVX3lxTE1USl9QZGM2WExyUktaWHp2eC1RYUowT191Zy03M0F3eDdSNGE0SzdiWXQ0Ni02OWpSYWVUTWJ1UXNROGRpN3U2aUl5aG5obUZJWGtsam4wdFEzSTFHc3ZlX3VVNU5YdFN0Z0NxS3VEUQ?oc=5",
+    "sourceUrl": "https://www.hansbiz.co.kr",
     "excerpt": "",
-    "date": "2026-12-21"
+    "date": "2026-12-27"
    },
    {
     "publisher": "뉴시스",
@@ -232,12 +222,12 @@
     "date": "2026-11-29"
    },
    {
-    "publisher": "시사저널e",
-    "title": "“용적률 400%도 역부족”···서울 전통시장 정비 난항",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSHh0b1FNT19UUEtYRTJ2QUJWd0Y3bUlpZ3M3SXJDOV95NEVIbWpYcm1XVkpDYUU2NnduOUhtWk1nTE4wbG9zN3NfYzkxM3ZXelpaTzVieWdkN2tEdElucWVVZUZPR09yNDgtc3ZoZk5HUdIBdkFVX3lxTFBONGZiaFdMX1hpb05RRF81Y2xSaXFOQUFJTjBIV1UxUU41UmZvbEFBUkE2d2gyYU9QSUZ1V29rcE44dEdDRmtwZndfMVB1TWVlTTRFRzUtd3FfUG5YTktmLTRnS3BYZjNSUWh5MmhmTkZyZ0JaZ2c?oc=5",
-    "sourceUrl": "https://www.sisajournal-e.com",
+    "publisher": "국토매일",
+    "title": "서울시, 전재연과 긴급 간담회…“재초환 전면 재검토·제도 개선 촉구”",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE54bzE4dFVGQXZVd1ZzRGZlbWV2dHl2dTVyQ0VKbFE1OEdEZUZkM01sMGJUSzlYQkVweEQ1aVduc0lvTFF3?oc=5",
+    "sourceUrl": "http://www.pmnews.co.kr",
     "excerpt": "",
-    "date": "2026-12-17"
+    "date": "2026-12-28"
    },
    {
     "publisher": "https://www.thedailyeconomy.kr/",
@@ -374,20 +364,20 @@
     "date": "2026-12-04"
    },
    {
+    "publisher": "매일경제",
+    "title": "“236조원 국가철도망 계획 공개”…GTX D 수서 경유·위례신사선 연장 수혜지 어딘가 보니",
+    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JbmY2VlBaaklwcXozTzVfMzd5WHEzRXQtZXVOUHhFcC1mU1RwdXdyR3htOEFqMlNqb0dmejI2enFoTVoxcTBBRWdzbmFNbVMtdGxpQ2MtWE8?oc=5",
+    "sourceUrl": "https://www.mk.co.kr",
+    "excerpt": "",
+    "date": "2026-12-10"
+   },
+   {
     "publisher": "땅집고",
     "title": "남양주에 GTX·4·8·9호선 이어 6호선까지…다산·양정·덕소의 교통 혁명",
     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOU09kYU1jV3M2SGN2eDdMNEdVNi1XY3BnUm13Y2xUWnM5N0lwaDdLWklzQ2FFMExWOTIxWXJGdWFlWkVORWdxVDRscldIMndVNlowMllyVm1CSXlxVlU4cmxoMXF6UmxrWUVTWlR4VnEzX2d6MmMyUlRuWms5RVHSAXNBVV95cUxQMkR0Rm83RmZGRG9LdFdXcTdxbkFwM2tocjNFS2c3X19jUFZqVzVHOVFfT0R6dDByeXN1NUo5QjVXVzBkUzZlR1VtaDU0dks5NlRxczVjQnVMYWF3cXgtUWJaOGNYU2dNTGNlSHZFYUEzZnEw?oc=5",
     "sourceUrl": "https://realty.chosun.com",
     "excerpt": "",
     "date": "2026-12-15"
-   },
-   {
-    "publisher": "데일리안",
-    "title": "철도 호재 쏟아지는 부천…시민들의 출퇴근은 언제 달라지나②",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRzE3TG5WdTl6cFdRZEJ1N05xWmpYVjZNVjYtLVZyVVpmMXI2Q2Z3NkNibzdjWGlzZkR5RXR5SWpFMHZTVWdKTTZKNDNmcEwwZ2phZmdnelVCWkRIVVFDTzVHendaaUVxalhibFRUeWV3NFlkZmtEZ1JucVhCaGtxQ096Yi1tUGREVXVJUm9CZ004QnQ5cUt2Z21WbzdVNjFHLWNWa3NCRWtkaDl3YlJ4WTBRV1AwV2FKRjJLU2JwaGJ5V2dLRng4LTZnenBKeWRpcGRucWxDN0hneHYybXl0MF9CY2syV0ZucjJLOXhFRkZUQmpIYkk4aw?oc=5",
-    "sourceUrl": "https://www.dailian.co.kr",
-    "excerpt": "",
-    "date": "2026-12-09"
    }
   ],
   "gap": [
