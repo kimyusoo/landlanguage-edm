@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T06:23:20.102Z",
+ "generatedAt": "2026-12-30T19:30:12.285Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -42,48 +42,6 @@
     "sourceUrl": "https://www.m-i.kr",
     "excerpt": "",
     "date": "2026-12-10"
-   }
-  ],
-  "supply": [
-   {
-    "publisher": "대한민국 정책브리핑",
-    "title": "내년 수도권 공공주택 5만 6000호 모집…최근 5년 평균의 2배",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5Ya2pYMUFpbUZKa3Z0Y0ZqMVdGdExHRk9ld01kRDlITU1lZFVLS2hSQmNrd2F5LVhpal9PYVNnbGNuS1FqZklrTGg0QzNWajJiQlZTUnZ5RWtjWVFGV2laRlRYTTE2WER1QmxyTg?oc=5",
-    "sourceUrl": "https://www.korea.kr",
-    "excerpt": "",
-    "date": "2026-11-26"
-   },
-   {
-    "publisher": "연합뉴스",
-    "title": "국토장관 \"서울 주택시장 아직 안정 아냐…공급속도 획기적으로\"",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nenFUd3JKdlRZVXh3cE5wa2FTQTRrQVpyY0FacE9QVEtmZmFESHM3LTB6WkJ4YzlFczNySDV4ZUJiWVFqRTBvMGsxZFp2a051UXd3LURGZ1RMREHSAWBBVV95cUxNT0FDTE1MeUJvN1Vxb2tySTQzYWlJcWZDOGR2aHNhSlFXc2JBVmNxX1p5UHpFU3FLckN0MUZGVDRMRW9EZ1FJc1FZQVZmUDZXZy1xMGM1SUQzNGxReDRGVlk?oc=5",
-    "sourceUrl": "https://www.yna.co.kr",
-    "excerpt": "",
-    "date": "2026-12-13"
-   },
-   {
-    "publisher": "경기일보",
-    "title": "정부, 내년 수도권 공공주택 5만6천가구 입주자 모집…5년 평균 두 배",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BQjBzZ2E5ZFRMZEg2aE9XSjcwUDNUNWEwNkhacmdOeE04WWY2WWlUcjlIdnBDOVRrX2ZBSlYyRzI1U1BpTTRsRllmQ0w1dFQzM2FaYUdHOXJLSkU?oc=5",
-    "sourceUrl": "https://www.kyeonggi.com",
-    "excerpt": "",
-    "date": "2026-11-26"
-   },
-   {
-    "publisher": "에너지경제신문",
-    "title": "태릉CC 첫 삽은 2029년… 올해 수도권 착공 목표보다 4만7000호 부족할 듯",
-    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB2NEQtMkFfNGFrY0djRUNvd0YxMVYtYnd0NTJId2Y3d0I3VlJkXzg0ZXoyQU80VFNMUTBlZXplYlVQZFlMekhTX3lrdUpfUVpQdEcxUWRiWG1aOVVmdHh1Yng1cw?oc=5",
-    "sourceUrl": "https://www.ekn.kr",
-    "excerpt": "",
-    "date": "2026-12-30"
-   },
-   {
-    "publisher": "서울파이낸스",
-    "title": "국토부, 공공주택 공급 속도 높인다···보상 장려금·인허가 완화 추진",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE12N0pqZHZNN0VaeF9vZzV5RTZRZ3pxUUVsOXNIR2I4R0xzUWNjdHRtSGhzNm5XaENXSnllVUVLNndGbkJNR2VCQWF1cnpXNDFtaUtLQjQtYUFwWF9KQ2U4Ym83ZEk4bnRuekE?oc=5",
-    "sourceUrl": "https://www.seoulfn.com",
-    "excerpt": "",
-    "date": "2026-11-24"
    }
   ],
   "tax": [
@@ -172,6 +130,14 @@
   ],
   "lease": [
    {
+    "publisher": "이투데이",
+    "title": "전세금은 HUG가 지킨다⋯‘전월세 안심신탁’ 첫 계약 체결",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1nYWhyaHN5bEc3cFNva1dwS2dUR01IRFJjTnpJSXo2TF9lYXJSZjNvQWhyOW5wTXJUcGU3bUFpVU9SRkgxZDRLTUYxcWJlRXdzTWJMZw?oc=5",
+    "sourceUrl": "https://www.etoday.co.kr",
+    "excerpt": "",
+    "date": "2026-12-17"
+   },
+   {
     "publisher": "미디어펜",
     "title": "서울 아파트·오피스텔 월세화 가속…주거비 부담 커졌다",
     "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5BejNjQ2JqZ3JFR3dUd3NhM0pVd3hrYlZCSmNzdTZoWmdTdzFvdzM2WW9EYTdudVhwNl9FSFh6Mm8ycndJd2J5TFNPYWNUbEVWbVc2YdIBWEFVX3lxTE9GUnZ2ZkxzVmxUeTMtNWkzMmxyODNZV0o5TlFuZjRQNkpzTmx1azRCRDY1clFsMENSck52V1VpaldXSmJ2Q3ZoNEdaZEphZ0ltdkJUQUczd0I?oc=5",
@@ -202,14 +168,6 @@
     "sourceUrl": "https://kbthink.com",
     "excerpt": "",
     "date": "2026-12-28"
-   },
-   {
-    "publisher": "뉴시스",
-    "title": "전세 매물 씨 마르자 재계약 급증…세입자들 '울며 눌러앉기'[전월세 쇼크③]",
-    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlcE5iZXFWcFIza0NwOFB0bGF0OWdQT29LejlXUERCMC1FSTVlTUkwNEN4Q1N6c2NrdlZoMHhZVTQwbjU4Q3BXb2JhNTlPejZtVE1zRnlPUmV6cVNXdDRtatIBeEFVX3lxTE92NVRRT0J5a1pxQTJaYk5TRHlmbVpnVl9ZazdERjFBNzZmcUVYTExLR2pfZ0VsMU1LTUFNNmVmbzdjNFBmMldSNGpHWVRWWVVEV2hpaXVmcDRsSS10MnNPazBMTW9KaTZkNFBwVXNNN1lFVnhubThSbQ?oc=5",
-    "sourceUrl": "https://www.newsis.com",
-    "excerpt": "",
-    "date": "2026-11-15"
    }
   ],
   "redev": [
@@ -222,12 +180,12 @@
     "date": "2026-11-29"
    },
    {
-    "publisher": "국토매일",
-    "title": "서울시, 전재연과 긴급 간담회…“재초환 전면 재검토·제도 개선 촉구”",
-    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE54bzE4dFVGQXZVd1ZzRGZlbWV2dHl2dTVyQ0VKbFE1OEdEZUZkM01sMGJUSzlYQkVweEQ1aVduc0lvTFF3?oc=5",
-    "sourceUrl": "http://www.pmnews.co.kr",
+    "publisher": "데일리하우징",
+    "title": "부산 수영구 수영현대아파트, 1200여 세대 재건축 정비구역 지정…안전진단 0.05점 차 탈락 5년 만",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BSEQzOF91dWVmaDIzM1ZwdjJMLTkwbGxoX0VVd00xd0Rvb1V5LS0tOGtkam5qajhDTkJFUDVIbjRNOHByOEJnUVpuaTJ3M2VKU3pvNkVpMWZ0SHpVa0NPT2V6RmFaeV9zN3JBMw?oc=5",
+    "sourceUrl": "https://www.dailyhousing.kr",
     "excerpt": "",
-    "date": "2026-12-28"
+    "date": "2026-12-30"
    },
    {
     "publisher": "https://www.thedailyeconomy.kr/",
@@ -238,12 +196,12 @@
     "date": "2026-11-20"
    },
    {
-    "publisher": "데일리하우징",
-    "title": "성남 삼익상대원아파트, 282세대 재건축 정비구역 지정…공공임대 부담에 용적률 280% 접고 250%로",
-    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TQ1pnYUxleE9XUXpEYVg4VDl1anFXLTI4d0hxczJEMXoxbzVRV3dTcVVYYUhFTkdFcGpjNi1YZkFzLThJQlhHWEJ2MHpFejlYam1KWC00ZXBKcXRESEZDMFFGNmV0UnVCd1pMZg?oc=5",
-    "sourceUrl": "https://www.dailyhousing.kr",
+    "publisher": "국토매일",
+    "title": "서울시, 전재연과 긴급 간담회…“재초환 전면 재검토·제도 개선 촉구”",
+    "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE54bzE4dFVGQXZVd1ZzRGZlbWV2dHl2dTVyQ0VKbFE1OEdEZUZkM01sMGJUSzlYQkVweEQ1aVduc0lvTFF3?oc=5",
+    "sourceUrl": "http://www.pmnews.co.kr",
     "excerpt": "",
-    "date": "2026-12-30"
+    "date": "2026-12-28"
    },
    {
     "publisher": "비즈니스플러스",
@@ -364,20 +322,20 @@
     "date": "2026-12-02"
    },
    {
-    "publisher": "땅집고",
-    "title": "남양주에 GTX·4·8·9호선 이어 6호선까지…다산·양정·덕소의 교통 혁명",
-    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOU09kYU1jV3M2SGN2eDdMNEdVNi1XY3BnUm13Y2xUWnM5N0lwaDdLWklzQ2FFMExWOTIxWXJGdWFlWkVORWdxVDRscldIMndVNlowMllyVm1CSXlxVlU4cmxoMXF6UmxrWUVTWlR4VnEzX2d6MmMyUlRuWms5RVHSAXNBVV95cUxQMkR0Rm83RmZGRG9LdFdXcTdxbkFwM2tocjNFS2c3X19jUFZqVzVHOVFfT0R6dDByeXN1NUo5QjVXVzBkUzZlR1VtaDU0dks5NlRxczVjQnVMYWF3cXgtUWJaOGNYU2dNTGNlSHZFYUEzZnEw?oc=5",
-    "sourceUrl": "https://realty.chosun.com",
+    "publisher": "패트론타임스",
+    "title": "실착공 돌입, 본궤도 오른…GTX-C노선 개발 수혜 경기 남부권, 수혜 단지 노려볼까",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1PN2cteEc3YUMxczRWcGt5dHd4cjhuNG01WWhOUVBubWNzZldjOVhYM1NFNW5LQWh4YzI4YnJiTmZGMkd5UmtuYWtrVnJvMkJORUxJ?oc=5",
+    "sourceUrl": "https://www.patrontimes.co.kr",
     "excerpt": "",
-    "date": "2026-12-15"
+    "date": "2026-11-20"
    },
    {
-    "publisher": "데일리안",
-    "title": "철도 호재 쏟아지는 부천…시민들의 출퇴근은 언제 달라지나②",
-    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRzE3TG5WdTl6cFdRZEJ1N05xWmpYVjZNVjYtLVZyVVpmMXI2Q2Z3NkNibzdjWGlzZkR5RXR5SWpFMHZTVWdKTTZKNDNmcEwwZ2phZmdnelVCWkRIVVFDTzVHendaaUVxalhibFRUeWV3NFlkZmtEZ1JucVhCaGtxQ096Yi1tUGREVXVJUm9CZ004QnQ5cUt2Z21WbzdVNjFHLWNWa3NCRWtkaDl3YlJ4WTBRV1AwV2FKRjJLU2JwaGJ5V2dLRng4LTZnenBKeWRpcGRucWxDN0hneHYybXl0MF9CY2syV0ZucjJLOXhFRkZUQmpIYkk4aw?oc=5",
-    "sourceUrl": "https://www.dailian.co.kr",
+    "publisher": "브릿지경제",
+    "title": "고양 철도망 5개 사업 국가계획 반영… 교통개선 기대 속 부동산 가치 재편 주목",
+    "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA2YUVfMjlvQ0xMaEIxUXlGN1NBS0JXSzg4M2dabE1OUjJjUzNoUDFJbXROTjQ0a0phN1Bkd1VYVm0wa284MW8taFZfN3l0R29LV1dqWmQ1Zw?oc=5",
+    "sourceUrl": "https://m.viva100.com",
     "excerpt": "",
-    "date": "2026-12-09"
+    "date": "2026-12-05"
    }
   ],
   "gap": [
@@ -424,12 +382,12 @@
     "date": "2026-12-08"
    },
    {
-    "publisher": "시사매거진",
-    "title": "[천살의 부동산 칼럼] 3기 신도시 분양가 '1억 원 거품'의 해부… 서리풀지구 '반값 아파트'가 묵살되는 구조적 이유",
-    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfekRiU1MxaU9rMlRHbFp4ZGxGaFUxS1k1Z3lOLW0ybjJyOHl2WDNxZnk5ZkVfZTBaVmIzZnpHd1ZfS2tmNnpaVUlEZk9fZUJkdk5Vdkc2RnhuYUZFajF3bThn?oc=5",
-    "sourceUrl": "https://www.sisamagazine.co.kr",
+    "publisher": "뉴스웍스",
+    "title": "LH, 고양창릉에 지분적립형 284가구…3기 신도시 첫 공급",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSklrLUF1UDlSYlFIOFBqcENlVTFmSExmUm5wWHJFU1dzNHA0RHBTcWVJYURSeC0wM1dQcmxoYlJWRHdyUUw1M2Y2amREV0hxekRRS1R4blk0THJnanVYNHgtUlAxYXA5eUR4M1Jfc9IBc0FVX3lxTE51WnlvZTlxamptSDZQbGFIV1dRVExsUUhINzFSUGFKYmlRcHQ1OGtyZzdBenROYXVINXhuendzckNXaENaSGpUSHZndzIxZzBMZTJMMnc5b3d4RTZCd3lROVBUaW5WRmFlU2lxcE9fazBhamM?oc=5",
+    "sourceUrl": "https://www.newsworks.co.kr",
     "excerpt": "",
-    "date": "2026-12-04"
+    "date": "2026-12-30"
    }
   ]
  }
