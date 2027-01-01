@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T06:52:32.914Z",
+ "generatedAt": "2027-01-01T19:51:14.848Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -28,12 +28,12 @@
     "date": "2026-11-26"
    },
    {
-    "publisher": "네이버페이 머니스토리",
-    "title": "2027년 집값, 오를까 내릴까? 시장을 가를 변수 5가지",
-    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVQ0ZkdkQ1A1Y3ZobkdnZWttMmZJTmNhSm4zU2VrX3Job3FYaHhfWWgxSnlOb3B4S3lWeWNlalAtOHhwdEYwWW9GMWdFYnFWNURndFFrZ0JnV0E?oc=5",
-    "sourceUrl": "https://story.pay.naver.com",
+    "publisher": "매일일보",
+    "title": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
+    "sourceUrl": "https://www.m-i.kr",
     "excerpt": "",
-    "date": "2026-12-21"
+    "date": "2026-12-10"
    },
    {
     "publisher": "KB Think",
@@ -96,6 +96,14 @@
     "date": "2026-12-03"
    },
    {
+    "publisher": "리얼캐스트",
+    "title": "종부세 14억원·다주택자 양도세 완화… 2027년 달라지는 부동산 제도",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SRTc4cUZPOGVESmZVdGd0Zl93V2lXQllGN1FxRy1NaEpRN2hYa0VmR25YaGF5cVlvTEJmcTFmMWxzSlVOQ0RYSEtGbHVjZDhlaDhIZi1QRmE1UlJELUxpeEtlb29IdVRT0gFsQVVfeXFMTUMzTFRuZWRMV3dxYWJoLTlLNVpMc2IyMVVFRUdldExQU2dRaDNFaE9GRU1aLXluckNQeVdLQlhNWGtPaWdPbjJaSElfNENZQzgzRk1PbXMxMi1UaVZlbG5NZ000NjVyWnJ2Vzd3?oc=5",
+    "sourceUrl": "https://www.rcast.co.kr",
+    "excerpt": "",
+    "date": "2026-12-22"
+   },
+   {
     "publisher": "조선일보",
     "title": "[뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5Ta1B2WWJPNXRXLUxOLTVSMERKMzdnemh3REZHbGVrNGM5bEZUblNVYTQ4X0xqU2dsbzlPUV90eE5mLUpwSHJTcGc3TVVfbDZKOXlVS3hiemdDV25WZHFFVi02SXdnT2ZDVVJRUXR1QWozRThsVk9wckEtVDU5dVFkc0pDRXNPaDZDQmxB?oc=5",
@@ -118,14 +126,6 @@
     "sourceUrl": "https://www.hankyung.com",
     "excerpt": "",
     "date": "2026-11-30"
-   },
-   {
-    "publisher": "리더스팩트",
-    "title": "[2027 세제｜부동산] 종부세·양도세 실거주 중심으로…세 부담 강화 수위는 낮춰",
-    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBFQ09zZzE3UTVqWmthaGhZajJJRVRsQzRmNDhVeHRscTlwN1F5RlcwUWxlUU1Zck42YmRKWHQ5UEFLOTcyZi1aMjBPWUJyUmROLU0yTGpQeFJFaVF0Z1VzSU5BaXV1Q0M4OFozdGh6NA?oc=5",
-    "sourceUrl": "http://www.leadersfact.co.kr",
-    "excerpt": "",
-    "date": "2026-12-03"
    }
   ],
   "stat": [
@@ -222,14 +222,6 @@
     "date": "2026-11-29"
    },
    {
-    "publisher": "시사저널e",
-    "title": "“용적률 400%도 역부족”···서울 전통시장 정비 난항",
-    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLSHh0b1FNT19UUEtYRTJ2QUJWd0Y3bUlpZ3M3SXJDOV95NEVIbWpYcm1XVkpDYUU2NnduOUhtWk1nTE4wbG9zN3NfYzkxM3ZXelpaTzVieWdkN2tEdElucWVVZUZPR09yNDgtc3ZoZk5HUdIBdkFVX3lxTFBONGZiaFdMX1hpb05RRF81Y2xSaXFOQUFJTjBIV1UxUU41UmZvbEFBUkE2d2gyYU9QSUZ1V29rcE44dEdDRmtwZndfMVB1TWVlTTRFRzUtd3FfUG5YTktmLTRnS3BYZjNSUWh5MmhmTkZyZ0JaZ2c?oc=5",
-    "sourceUrl": "https://www.sisajournal-e.com",
-    "excerpt": "",
-    "date": "2026-12-17"
-   },
-   {
     "publisher": "데일리하우징",
     "title": "부산 수영구 수영현대아파트, 1200여 세대 재건축 정비구역 지정…안전진단 0.05점 차 탈락 5년 만",
     "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BSEQzOF91dWVmaDIzM1ZwdjJMLTkwbGxoX0VVd00xd0Rvb1V5LS0tOGtkam5qajhDTkJFUDVIbjRNOHByOEJnUVpuaTJ3M2VKU3pvNkVpMWZ0SHpVa0NPT2V6RmFaeV9zN3JBMw?oc=5",
@@ -252,6 +244,14 @@
     "sourceUrl": "http://www.pmnews.co.kr",
     "excerpt": "",
     "date": "2026-12-28"
+   },
+   {
+    "publisher": "비즈니스플러스",
+    "title": "[요즘 부동산+/㉟]재건축 끝에 수억원 고지서…'환수냐 공급 위축이냐' 시장의 셈법 달라진다",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lbE44em5TZTQxV1BPbVk5a3BtNHdZM2t3M1E5blNWQUUzZkdwcEh2TWYxeE8waWFpWkFKYV8tNk84SU1aWXV0U1o3QUdBMUotdTVUMlRwdGtwZW5UNENLZS13bE14eTRaNWhGcloxaw?oc=5",
+    "sourceUrl": "https://www.businessplus.kr",
+    "excerpt": "",
+    "date": "2026-11-25"
    }
   ],
   "loan": [
@@ -408,14 +408,6 @@
     "date": "2026-11-18"
    },
    {
-    "publisher": "한겨레",
-    "title": "인천·시흥 등 수도권 공공택지 ‘청약 미달’…높아진 분양가 발목",
-    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBnN2p0dVFIbXlVTUs3M0RfYTNWT1JndkkxTkg1RGlFX042LUl3VkEwOGV5Z09zQzRhVkdHMVIweFZReE1xY0QyV0s3NGlwWE1sLTB4b2pFUl81eS1wcWVnNFdUNFhmNFVj?oc=5",
-    "sourceUrl": "https://www.hani.co.kr",
-    "excerpt": "",
-    "date": "2026-12-02"
-   },
-   {
     "publisher": "뉴스웍스",
     "title": "LH, 고양창릉에 지분적립형 284가구…3기 신도시 첫 공급",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSklrLUF1UDlSYlFIOFBqcENlVTFmSExmUm5wWHJFU1dzNHA0RHBTcWVJYURSeC0wM1dQcmxoYlJWRHdyUUw1M2Y2amREV0hxekRRS1R4blk0THJnanVYNHgtUlAxYXA5eUR4M1Jfc9IBc0FVX3lxTE51WnlvZTlxamptSDZQbGFIV1dRVExsUUhINzFSUGFKYmlRcHQ1OGtyZzdBenROYXVINXhuendzckNXaENaSGpUSHZndzIxZzBMZTJMMnc5b3d4RTZCd3lROVBUaW5WRmFlU2lxcE9fazBhamM?oc=5",
@@ -430,6 +422,14 @@
     "sourceUrl": "http://www.nyjnews.net",
     "excerpt": "",
     "date": "2026-12-22"
+   },
+   {
+    "publisher": "아시아투데이",
+    "title": "3기 신도시 땅 닦는 데만 766억 더…분양가 또 오르나",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5mb0tRSG9uTG1sMFVsZ2JYd0lTejhzeldMeU5vTjA3RVBxa3ZSOUp6U1I5dVAyaGEzLUx2MVhneGlLcTNPcU5sUkxSR0FWMWRwdy0wNXQ3WF9mWHRDLUpBTC1aV0hMV3B3V3JBTzJB?oc=5",
+    "sourceUrl": "https://www.asiatoday.co.kr",
+    "excerpt": "",
+    "date": "2026-12-08"
    }
   ]
  }
