@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T06:10:30.347Z",
+ "generatedAt": "2027-01-02T13:42:26.656Z",
  "source": "Google News RSS",
  "topics": {
   "rate": [
@@ -28,12 +28,12 @@
     "date": "2026-12-23"
    },
    {
-    "publisher": "매일일보",
-    "title": "[기획] 기준금리 내년에도 인상 기조…서울 집값도 잡을까",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5KZlQyYm5wRXQwOWJmWmx5aWszdUdlZGl4a3lXY3pHanhtRUttVEJjSkFtT0RTTHFSUU9OVC01bkp3RTBJbjhuTmN6RGJ0WGZHbUUxcjB6bS1XRmtZMjJGYkFmZnM?oc=5",
-    "sourceUrl": "https://www.m-i.kr",
+    "publisher": "네이버페이 머니스토리",
+    "title": "2027년 집값, 오를까 내릴까? 시장을 가를 변수 5가지",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83YVQ0ZkdkQ1A1Y3ZobkdnZWttMmZJTmNhSm4zU2VrX3Job3FYaHhfWWgxSnlOb3B4S3lWeWNlalAtOHhwdEYwWW9GMWdFYnFWNURndFFrZ0JnV0E?oc=5",
+    "sourceUrl": "https://story.pay.naver.com",
     "excerpt": "",
-    "date": "2026-12-10"
+    "date": "2026-12-21"
    },
    {
     "publisher": "KB Think",
@@ -104,14 +104,6 @@
     "date": "2026-12-22"
    },
    {
-    "publisher": "뉴스핌",
-    "title": "보유세·양도세 함께 강화하면…세입자 보증금 부담 2.70%↑",
-    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1weEJ6dEJCNDQtZFJrN0pCN2w1RXA2MzEyMVZEU2l0WnlWdTBXVUFia21mRHpXV1hrV1BlNVRPSjN6cEZHcl9YV1VZY0ZReDNLNnRrakNyR0M4UG9k?oc=5",
-    "sourceUrl": "https://www.newspim.com",
-    "excerpt": "",
-    "date": "2026-12-11"
-   },
-   {
     "publisher": "조선일보",
     "title": "[뉴스 저격] 18억 한 채 실거주자는 종부세, 9억 두 채 갭투자 부부는 비과세?",
     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaW5Ta1B2WWJPNXRXLUxOLTVSMERKMzdnemh3REZHbGVrNGM5bEZUblNVYTQ4X0xqU2dsbzlPUV90eE5mLUpwSHJTcGc3TVVfbDZKOXlVS3hiemdDV25WZHFFVi02SXdnT2ZDVVJRUXR1QWozRThsVk9wckEtVDU5dVFkc0pDRXNPaDZDQmxB?oc=5",
@@ -126,6 +118,14 @@
     "sourceUrl": "https://stock.mk.co.kr",
     "excerpt": "",
     "date": "2026-12-31"
+   },
+   {
+    "publisher": "한국경제",
+    "title": "초고가·비거주 1주택자, 내년 종부세 대폭 늘어난다",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ST2ZwZFRFRFBKd21hbDl1MVpzODJTUDk2dU9HQ0ExaHNTdzdSbV9xdl9sOXpiYW45b21COWF6UFVuc0tHOGczWnNCb3N2dWtEZVMzQmg2cjg2Zw?oc=5",
+    "sourceUrl": "https://www.hankyung.com",
+    "excerpt": "",
+    "date": "2026-11-30"
    }
   ],
   "stat": [
@@ -196,20 +196,20 @@
     "date": "2026-12-15"
    },
    {
-    "publisher": "조선일보",
-    "title": "서울시 2027년 주택 정책 목표 ’전·월세 시장 안정’",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNW1LTGFQaTBIeGxDaHBaZTNSMnMzYy1XWnQ0QVY5QzQ1Mm5INFNYVTYzTmFmMFI1UF81LWsxWEFONDA1WDVkaXUyNnZzXy1fT1RQWlN4cnQxZUZHb2QzMjRuUFk2OGpnRHR1eHExMDZSM21yYTJ5OXBtLUw3c19wZnBnZkJBZi1uMXRNZWo3d3I?oc=5",
-    "sourceUrl": "https://www.chosun.com",
-    "excerpt": "",
-    "date": "2026-12-31"
-   },
-   {
     "publisher": "KB Think",
     "title": "[주택공급 점검] 전월세 공급, '숫자'와 '체감' 사이",
     "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE80bWJRa1dBU1RLQkxIWV9NOE8taElabUhOWVZUa2dIQk9VVXhaUXpPWFI5QWlsMFU4dHdMY3lqWVhrX1VoZXhZOFU2R1RQVmdJYUFPVi1ObEZlck1BVUg0bTlKUDItTUZlYUpoYk1IbHBHZw?oc=5",
     "sourceUrl": "https://kbthink.com",
     "excerpt": "",
     "date": "2026-12-28"
+   },
+   {
+    "publisher": "조선일보",
+    "title": "서울시 2027년 주택 정책 목표 ’전·월세 시장 안정’",
+    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNW1LTGFQaTBIeGxDaHBaZTNSMnMzYy1XWnQ0QVY5QzQ1Mm5INFNYVTYzTmFmMFI1UF81LWsxWEFONDA1WDVkaXUyNnZzXy1fT1RQWlN4cnQxZUZHb2QzMjRuUFk2OGpnRHR1eHExMDZSM21yYTJ5OXBtLUw3c19wZnBnZkJBZi1uMXRNZWo3d3I?oc=5",
+    "sourceUrl": "https://www.chosun.com",
+    "excerpt": "",
+    "date": "2026-12-31"
    }
   ],
   "redev": [
@@ -400,14 +400,6 @@
     "date": "2026-12-07"
    },
    {
-    "publisher": "매일경제",
-    "title": "“어디쯤 왔나, 수도권 신규 공공택지” … 무주택자 청약은 이렇게",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRkNPNlJwYmVMTGdvUTB0YjhnNFlJbC1QZ1pXNURGcnhlWUhSMWpiTlgtV3NWSWtZdXVNY01lNng1dS1Fd0VsVzhobFFBQXNza0ZKSGM4anE?oc=5",
-    "sourceUrl": "https://www.mk.co.kr",
-    "excerpt": "",
-    "date": "2026-11-18"
-   },
-   {
     "publisher": "뉴스웍스",
     "title": "LH, 고양창릉에 지분적립형 284가구…3기 신도시 첫 공급",
     "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9rSklrLUF1UDlSYlFIOFBqcENlVTFmSExmUm5wWHJFU1dzNHA0RHBTcWVJYURSeC0wM1dQcmxoYlJWRHdyUUw1M2Y2amREV0hxekRRS1R4blk0THJnanVYNHgtUlAxYXA5eUR4M1Jfc9IBc0FVX3lxTE51WnlvZTlxamptSDZQbGFIV1dRVExsUUhINzFSUGFKYmlRcHQ1OGtyZzdBenROYXVINXhuendzckNXaENaSGpUSHZndzIxZzBMZTJMMnc5b3d4RTZCd3lROVBUaW5WRmFlU2lxcE9fazBhamM?oc=5",
@@ -430,6 +422,14 @@
     "sourceUrl": "https://www.asiatoday.co.kr",
     "excerpt": "",
     "date": "2026-12-08"
+   },
+   {
+    "publisher": "시사매거진",
+    "title": "[천살의 부동산 칼럼] 3기 신도시 분양가 '1억 원 거품'의 해부… 서리풀지구 '반값 아파트'가 묵살되는 구조적 이유",
+    "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfekRiU1MxaU9rMlRHbFp4ZGxGaFUxS1k1Z3lOLW0ybjJyOHl2WDNxZnk5ZkVfZTBaVmIzZnpHd1ZfS2tmNnpaVUlEZk9fZUJkdk5Vdkc2RnhuYUZFajF3bThn?oc=5",
+    "sourceUrl": "https://www.sisamagazine.co.kr",
+    "excerpt": "",
+    "date": "2026-12-04"
    }
   ]
  }
